@@ -87,8 +87,8 @@
 
   // ── star count ──────────────────────────────
   var count = document.getElementById('starCount');
-  if (count && stwater20/five-hour-temple.indexOf('/') > 0) {
-    fetch('https://api.github.com/repos/' + stwater20/five-hour-temple)
+  if (count && REPO_SLUG.indexOf('/') > 0) {
+    fetch('https://api.github.com/repos/' + REPO_SLUG)
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
         if (d && typeof d.stargazers_count === 'number') count.textContent = d.stargazers_count;

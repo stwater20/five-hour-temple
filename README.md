@@ -3,7 +3,7 @@
 求一支籤，看看今天 Claude 會用哪一句話把你擋在門外。
 A temple oracle take on the usage-limit messages Claude actually shows.
 
-**中文** → https://stwater20.github.io/five-hour-temple/ · **English** → https://stwater20.github.io/five-hour-temple/en/
+**中文** → https://five-hour-temple.sectools.tw/ · **English** → https://five-hour-temple.sectools.tw/en/
 
 九支籤，每一句都是真實出現過的訊息 —— 來自 Claude Code 終端機、claude.ai 網頁與 API 回應。附籤解、所求、行人、失物，以及一個沒有任何實際作用的五小時重置倒數。抽到下下籤請擲筊再問一次。
 

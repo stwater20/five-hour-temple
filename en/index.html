@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Five-Hour Temple — Draw a Claude Rate Limit Oracle | SecTools.tw</title>
+<meta name="description" content="Shake the tube and see which usage-limit message Claude blocks you with today. Real strings from Claude Code, claude.ai and the API, each with a fortune, a wish, and a lost item.">
+<link rel="canonical" href="https://stwater20.github.io/five-hour-temple/en/">
+<link rel="alternate" hreflang="zh-Hant" href="https://stwater20.github.io/five-hour-temple/">
+<link rel="alternate" hreflang="en" href="https://stwater20.github.io/five-hour-temple/en/">
+<link rel="alternate" hreflang="x-default" href="https://stwater20.github.io/five-hour-temple/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="SecTools.tw">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Five-Hour Temple">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:title" content="The Five-Hour Temple — Draw a Claude Rate Limit Oracle">
+<meta property="og:description" content="Shake the tube and see which usage-limit message Claude blocks you with today.">
+<meta property="og:url" content="https://stwater20.github.io/five-hour-temple/en/">
+<meta property="og:image" content="https://stwater20.github.io/five-hour-temple/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Five-Hour Temple — Draw a Claude Rate Limit Oracle">
+<meta name="twitter:description" content="Shake the tube and see which usage-limit message Claude blocks you with today.">
+<meta name="twitter:image" content="https://stwater20.github.io/five-hour-temple/og.png">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23171310'/><g fill='%23D0342C'><path d='M4 8h24v3H4z'/><rect x='6' y='13' width='20' height='2.2'/><rect x='9' y='11' width='3' height='16'/><rect x='20' y='11' width='3' height='16'/></g></svg>">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
+<script>
+(function(){
+  var t;
+  try{ t = localStorage.getItem('temple-theme'); }catch(e){}
+  if(t !== 'light' && t !== 'dark'){
+    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://stwater20.github.io/five-hour-temple/#website-en",
+      "url":"https://stwater20.github.io/five-hour-temple/en/",
+      "name":"The Five-Hour Temple",
+      "inLanguage":"en",
+      "publisher":{"@type":"Organization","name":"SecTools.tw","url":"https://sectools.tw/"}
+    },
+    {
+      "@type":"WebApplication",
+      "name":"The Five-Hour Temple — Rate Limit Oracle",
+      "url":"https://stwater20.github.io/five-hour-temple/en/",
+      "applicationCategory":"EntertainmentApplication",
+      "operatingSystem":"Any",
+      "browserRequirements":"Requires JavaScript",
+      "description":"A temple oracle take on the usage-limit messages Claude actually shows across its interfaces.",
+      "isPartOf":{"@id":"https://stwater20.github.io/five-hour-temple/#website-en"},
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"How often does a Claude usage limit reset?",
+         "acceptedAnswer":{"@type":"Answer","text":"Subscription plans use a rolling five-hour window that starts with your first message of the session. A separate weekly cap sits on top, which is why a reset time can sometimes land several days away."}},
+        {"@type":"Question","name":"Why does chatting on the web drain Claude Code?",
+         "acceptedAnswer":{"@type":"Answer","text":"claude.ai, Claude Code and Claude Desktop all draw from the same account-level allowance, so usage anywhere counts toward the same limit."}},
+        {"@type":"Question","name":"What can I do when I hit the limit?",
+         "acceptedAnswer":{"@type":"Answer","text":"Switch to a lighter model, start a fresh conversation to shorten the context, or wait for the window to reset. Developers can move to pay-as-you-go API usage."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="banner-top" aria-hidden="true">
+  <div class="band"></div>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <div class="denglong l"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
+  <div class="denglong r"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
+</div>
+
+<a class="skip" href="#altar">Skip to the tube</a>
+
+<nav class="topbar">
+  <a class="brand" href="https://sectools.tw/" rel="noopener">SecTools<span>.tw</span></a>
+  <div class="topbar-right">
+    <button class="theme" id="themeBtn" type="button" aria-label="Toggle day and night" title="Toggle day and night"><span class="night">夜</span><span class="day">日</span></button>
+    <a class="lang" href="../" hreflang="zh-Hant">中文</a>
+    <a class="star" id="starBtn" href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener" aria-label="Star this project on GitHub">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.4 4.87 5.35.78-3.87 3.78.91 5.32L8 12.5l-4.79 2.5.91-5.32L.25 5.9l5.35-.78z"/></svg>
+      <span>Star</span><b id="starCount">·</b>
+    </a>
+  </div>
+</nav>
+
+<div class="grounds">
+<header class="hero">
+  <div class="temple">
+    <svg class="roof" viewBox="0 0 320 100" role="img" aria-label="A swallowtail temple eave">
+      <!-- 燕尾脊: sags in the middle, tips sweep up -->
+      <path class="tile" d="M6 22 Q160 54 314 22 L314 37 Q160 69 6 37 Z"/>
+      <path class="tile" d="M6 37 L1 8 L21 29 Z"/>
+      <path class="tile" d="M314 37 L319 8 L299 29 Z"/>
+      <!-- 剪黏 -->
+      <rect class="jade" x="126" y="44" width="14" height="5" rx="1"/>
+      <rect class="jade" x="180" y="44" width="14" height="5" rx="1"/>
+      <!-- 中脊寶珠 -->
+      <circle class="gold" cx="160" cy="42" r="7"/>
+      <path class="gold" d="M160 28 l4.5 9 h-9 z"/>
+      <!-- 簷: the eave, low at the centre and lifting at the corners -->
+      <path class="tile-dark" d="M34 52 Q160 88 286 52 L286 66 Q160 102 34 66 Z"/>
+      <path class="eave" d="M40 68 Q160 100 280 68 L280 73 Q160 105 40 73 Z"/>
+      <!-- 瓦當 -->
+      <g class="gold">
+        <circle cx="62" cy="77" r="3.6"/><circle cx="95" cy="84" r="3.6"/>
+        <circle cx="128" cy="88" r="3.6"/><circle cx="160" cy="89" r="3.6"/>
+        <circle cx="192" cy="88" r="3.6"/><circle cx="225" cy="84" r="3.6"/>
+        <circle cx="258" cy="77" r="3.6"/>
+      </g>
+    </svg>
+  </div>
+  <div class="plaque">
+    <h1 class="en">Five-Hour Temple</h1>
+    <div class="sub">五小時宮 · RATE LIMIT ORACLE</div>
+  </div>
+  <p class="creed">Ordinary people pray for money and marriage.<br>Engineers pray for quota.</p>
+</header>
+
+  <section class="altar" id="altar">
+    <div class="tube-wrap" id="tubeWrap" aria-hidden="true">
+      <div class="sticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <i class="chosen"></i>
+      <div class="tube"><span>籤筒</span></div>
+    </div>
+    <button id="drawBtn">SHAKE</button>
+
+    <article class="slip" id="slip" aria-live="polite">
+      <div class="slip-top">
+        <div class="slip-main">
+          <div class="num" id="slipNum"></div>
+          <div class="string" id="slipString"></div>
+        </div>
+        <div class="luck" id="slipLuck"></div>
+      </div>
+      <div class="verdict">
+        <span class="label">THE READING</span>
+        <span id="slipVerdict"></span>
+      </div>
+      <div class="omikuji">
+        <div><b>What you seek</b><span id="omWish"></span></div>
+        <div><b>The traveller</b><span id="omWait"></span></div>
+        <div><b>Lost item</b><span id="omLost"></span></div>
+      </div>
+      <p class="tie">Draw a bad one and you may ask again with the moon blocks.<br>The deity will reconsider. Your quota will not.</p>
+    </article>
+
+    <p class="hint">Free. No offering required. Shake until satisfied.</p>
+
+    <p class="censer" id="censer">NEXT RESET &nbsp;<strong>--:--:--</strong></p>
+  </section>
+</div>
+
+<main class="reading">
+  <section class="scroll">
+    <h2>All nine fortunes</h2>
+    <p class="lede">Every line below is a message that has genuinely appeared — in the Claude Code terminal, on claude.ai, or in an API response.</p>
+    <ol class="list">
+      <li><b>No. 1 · Moderate blessing</b><code>Approaching usage limit</code><span>The red text appears in the corner. This is a warning, not a punishment.</span></li>
+      <li><b>No. 7 · Middling</b><code>You are out of free messages until 9 PM</code><span>The free tier lives in someone else's house. Nine o'clock is still today.</span></li>
+      <li><b>No. 12 · Middling</b><code>Your limit will reset at 3pm (America/Santiago)</code><span>An afternoon in Chile is not your afternoon. Wrong timezone, wrong life.</span></li>
+      <li><b>No. 19 · Great misfortune</b><code>Opus weekly limit reached ∙ resets Oct 6, 1pm</code><span>Five hours is a small gate. A week is a large one.</span></li>
+      <li><b>No. 23 · Misfortune</b><code>You've hit your usage limit.</code><span>Six words. No reason given, no room to argue.</span></li>
+      <li><b>No. 30 · Misfortune</b><code>API Error: Rate limit reached · 429</code><span>Subscription and API share one sentence, so nobody knows the cause of death.</span></li>
+      <li><b>No. 36 · Moderate blessing</b><code>Tip: Long chats cause you to reach your usage limits faster.</code><span>It warned you already. This is not a punishment, it is an echo.</span></li>
+      <li><b>No. 40 · Misfortune</b><code>/upgrade to increase your usage limit</code><span>This is not a fortune. This is an ad. The deity is holding out a hand.</span></li>
+      <li><b>No. 49 · Great blessing</b><code>(no message — quota intact)</code><span>A clean screen, no red text. Great fortune, and it will not last.</span></li>
+    </ol>
+  </section>
+
+  <section class="faq">
+    <h2>Three questions people keep asking</h2>
+    <dl>
+      <dt>How often does the limit reset?</dt>
+      <dd>Subscriptions run on a rolling five-hour window that starts with your first message. A weekly cap sits on top of it, which is why a reset time occasionally lands several days out. That is the weekly cap, not a bug.</dd>
+      <dt>Why did chatting on the web drain Claude Code?</dt>
+      <dd>claude.ai, Claude Code and Claude Desktop all pull from one account-level allowance. Whichever surface you use, it is the same bucket.</dd>
+      <dt>What can I actually do about it?</dt>
+      <dd>Switch to a lighter model, start a fresh conversation to cut the context, or wait. Developers can move to pay-as-you-go API usage. Shaking the tube does nothing, but it beats staring at the clock.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p class="offering">Offered at <a href="https://sectools.tw/" rel="noopener">SecTools.tw</a>, filed under <a href="https://sectools.tw/tools" rel="noopener">gloriously useless tools</a>.</p>
+  <p class="fineprint">
+    Legally meaningless, and it will not raise your quota.<br>
+    All fortunes are real error messages. Any resemblance to your afternoon is not a coincidence.
+  </p>
+  <p class="foot-links">
+    <a href="../" hreflang="zh-Hant">中文</a> ·
+    <a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">Source</a> ·
+    <a href="https://sectools.tw/" rel="noopener">SecTools.tw</a>
+  </p>
+</footer>
+
+<script>
+const stwater20/five-hour-temple = 'stwater20/five-hour-temple';
+
+const FORTUNES = [
+  { num:"No. 1", luck:"MODERATE BLESSING", tier:"good",
+    text:"Approaching usage limit · /model to use best available model",
+    verdict:"The red text appears at the edge of the screen.<br>This is a warning, and warnings are a kindness. Commit now.",
+    wish:"Granted, if you act now", wait:"Arrives in five hours", lost:"Not lost yet — save it" },
+  { num:"No. 7", luck:"MIDDLING", tier:"mid",
+    text:"You are out of free messages until 9 PM",
+    verdict:"The free tier has always lived in someone else's house.<br>Nine o'clock is still today. Consider this mercy.",
+    wish:"Granted this evening", wait:"Comes at nine", lost:"In the fridge. Go eat." },
+  { num:"No. 12", luck:"MIDDLING", tier:"mid",
+    text:"Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)",
+    verdict:"An afternoon in Chile is not your afternoon.<br>One wrong timezone, one wrong life. This fortune governs confusion.",
+    wish:"The hour has not come", wait:"Arrives — you did the math wrong", lost:"Your timezone" },
+  { num:"No. 19", luck:"GREAT MISFORTUNE", tier:"bad",
+    text:"Opus weekly limit reached ∙ resets Oct 6, 1pm",
+    verdict:"Five hours is a small gate. A week is a large one.<br>This fortune governs a seven-day sentence. Behave, and use Sonnet.",
+    wish:"Revisit in seven days", wait:"October the sixth", lost:"This entire week" },
+  { num:"No. 23", luck:"MISFORTUNE", tier:"bad",
+    text:"You've hit your usage limit.",
+    verdict:"Six words. No reason, no appeal, no room to argue.<br>The greatest truths are short. So are the greatest rejections.",
+    wish:"Not granted", wait:"Does not come", lost:"Not found" },
+  { num:"No. 30", luck:"MISFORTUNE", tier:"bad",
+    text:"API Error: Rate limit reached  ·  429 rate_limit_error",
+    verdict:"Subscription and API share one sentence.<br>Nobody can tell the cause of death. This fortune governs confusion.",
+    wish:"Granted once you investigate", wait:"Came to the wrong gate", lost:"The cause of death" },
+  { num:"No. 36", luck:"MODERATE BLESSING", tier:"good",
+    text:"Tip: Long chats cause you to reach your usage limits faster.",
+    verdict:"It told you this already. You did not listen.<br>This is not a punishment. It is an echo.",
+    wish:"Granted in a new conversation", wait:"Already at the gate", lost:"Your context. Start fresh." },
+  { num:"No. 40", luck:"MISFORTUNE", tier:"bad",
+    text:"/upgrade to increase your usage limit",
+    verdict:"This is not a fortune. This is an advertisement.<br>The deity is holding out a hand, and its meaning is plain.",
+    wish:"Granted, for a price", wait:"A salesperson", lost:"Your wallet" },
+  { num:"No. 49", luck:"GREAT BLESSING", tier:"good",
+    text:"// no message · quota intact",
+    verdict:"A clean screen. No red text anywhere.<br>Great fortune — and it will not last. Spend it now.",
+    wish:"Granted immediately", wait:"Comes at once", lost:"Nothing" }
+];
+
+const LABELS = { again:"SHAKE AGAIN", reset:"NEXT RESET &nbsp;" };
+</script>
+<script src="../app.js"></script>
+</body>
+</html>

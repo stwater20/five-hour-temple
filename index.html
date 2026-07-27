@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>五小時宮 — 抽一張 Claude Rate Limit 籤詩 | SecTools.tw</title>
+<meta name="description" content="搖一支籤，看看今天 Claude 會用哪一句話把你擋在門外。收錄 Claude Code、claude.ai 與 API 真實出現的用量上限訊息，附運勢與所求、行人、失物。">
+<link rel="canonical" href="https://stwater20.github.io/five-hour-temple/">
+<link rel="alternate" hreflang="zh-Hant" href="https://stwater20.github.io/five-hour-temple/">
+<link rel="alternate" hreflang="en" href="https://stwater20.github.io/five-hour-temple/en/">
+<link rel="alternate" hreflang="x-default" href="https://stwater20.github.io/five-hour-temple/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="SecTools.tw">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="五小時宮">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="五小時宮 — 抽一張 Claude Rate Limit 籤詩">
+<meta property="og:description" content="搖一支籤，看看今天 Claude 會用哪一句話把你擋在門外。">
+<meta property="og:url" content="https://stwater20.github.io/five-hour-temple/">
+<meta property="og:image" content="https://stwater20.github.io/five-hour-temple/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="五小時宮 — 抽一張 Claude Rate Limit 籤詩">
+<meta name="twitter:description" content="搖一支籤，看看今天 Claude 會用哪一句話把你擋在門外。">
+<meta name="twitter:image" content="https://stwater20.github.io/five-hour-temple/og.png">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23171310'/><g fill='%23D0342C'><path d='M4 8h24v3H4z'/><rect x='6' y='13' width='20' height='2.2'/><rect x='9' y='11' width='3' height='16'/><rect x='20' y='11' width='3' height='16'/></g></svg>">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
+<script>
+(function(){
+  var t;
+  try{ t = localStorage.getItem('temple-theme'); }catch(e){}
+  if(t !== 'light' && t !== 'dark'){
+    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://stwater20.github.io/five-hour-temple/#website",
+      "url":"https://stwater20.github.io/five-hour-temple/",
+      "name":"五小時宮",
+      "inLanguage":"zh-Hant",
+      "publisher":{"@type":"Organization","name":"SecTools.tw","url":"https://sectools.tw/"}
+    },
+    {
+      "@type":"WebApplication",
+      "name":"五小時宮 — Rate Limit 籤詩",
+      "url":"https://stwater20.github.io/five-hour-temple/",
+      "applicationCategory":"EntertainmentApplication",
+      "operatingSystem":"Any",
+      "browserRequirements":"需支援 JavaScript 的瀏覽器",
+      "description":"以宮籤詩的形式，呈現 Claude 各介面真實出現過的用量上限訊息。",
+      "isPartOf":{"@id":"https://stwater20.github.io/five-hour-temple/#website"},
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"Claude 的用量上限多久重置一次？",
+         "acceptedAnswer":{"@type":"Answer","text":"訂閱方案採五小時的滾動視窗，從你當天第一則訊息開始計算；另外還有一層每週上限，因此有時會看到重置時間落在好幾天之後。"}},
+        {"@type":"Question","name":"為什麼在網頁聊天也會影響 Claude Code 的額度？",
+         "acceptedAnswer":{"@type":"Answer","text":"claude.ai、Claude Code、Claude Desktop 共用同一份帳號額度，任何一邊的用量都會計入同一個上限。"}},
+        {"@type":"Question","name":"被擋住的時候可以怎麼辦？",
+         "acceptedAnswer":{"@type":"Answer","text":"可以切換到較輕量的模型、開新對話縮短上下文，或等待視窗重置。開發者則可改用 API 的用量付費方式。"}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="banner-top" aria-hidden="true">
+  <div class="band"></div>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <span class="tassel"><i></i><i></i></span>
+  <div class="denglong l"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
+  <div class="denglong r"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
+</div>
+
+<a class="skip" href="#altar">跳到求籤</a>
+
+<nav class="topbar">
+  <a class="brand" href="https://sectools.tw/" rel="noopener">SecTools<span>.tw</span></a>
+  <div class="topbar-right">
+    <button class="theme" id="themeBtn" type="button" aria-label="切換日夜模式" title="切換日夜模式"><span class="night">夜</span><span class="day">日</span></button>
+    <a class="lang" href="en/" hreflang="en">EN</a>
+    <a class="star" id="starBtn" href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener" aria-label="在 GitHub 上給這個專案一顆星">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.4 4.87 5.35.78-3.87 3.78.91 5.32L8 12.5l-4.79 2.5.91-5.32L.25 5.9l5.35-.78z"/></svg>
+      <span>Star</span><b id="starCount">·</b>
+    </a>
+  </div>
+</nav>
+
+<div class="grounds">
+<header class="hero">
+  <div class="temple">
+    <svg class="roof" viewBox="0 0 320 100" role="img" aria-label="燕尾脊廟簷">
+      <!-- 燕尾脊: sags in the middle, tips sweep up -->
+      <path class="tile" d="M6 22 Q160 54 314 22 L314 37 Q160 69 6 37 Z"/>
+      <path class="tile" d="M6 37 L1 8 L21 29 Z"/>
+      <path class="tile" d="M314 37 L319 8 L299 29 Z"/>
+      <!-- 剪黏 -->
+      <rect class="jade" x="126" y="44" width="14" height="5" rx="1"/>
+      <rect class="jade" x="180" y="44" width="14" height="5" rx="1"/>
+      <!-- 中脊寶珠 -->
+      <circle class="gold" cx="160" cy="42" r="7"/>
+      <path class="gold" d="M160 28 l4.5 9 h-9 z"/>
+      <!-- 簷: the eave, low at the centre and lifting at the corners -->
+      <path class="tile-dark" d="M34 52 Q160 88 286 52 L286 66 Q160 102 34 66 Z"/>
+      <path class="eave" d="M40 68 Q160 100 280 68 L280 73 Q160 105 40 73 Z"/>
+      <!-- 瓦當 -->
+      <g class="gold">
+        <circle cx="62" cy="77" r="3.6"/><circle cx="95" cy="84" r="3.6"/>
+        <circle cx="128" cy="88" r="3.6"/><circle cx="160" cy="89" r="3.6"/>
+        <circle cx="192" cy="88" r="3.6"/><circle cx="225" cy="84" r="3.6"/>
+        <circle cx="258" cy="77" r="3.6"/>
+      </g>
+    </svg>
+  </div>
+  <div class="plaque">
+    <h1>五小時宮</h1>
+    <div class="sub">THE FIVE-HOUR TEMPLE</div>
+  </div>
+  <p class="creed">凡人求財求姻緣，工程師求額度。<br>心誠則靈，靈了也不會多給你 token。</p>
+</header>
+
+  <section class="altar" id="altar">
+    <div class="tube-wrap" id="tubeWrap" aria-hidden="true">
+      <div class="sticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <i class="chosen"></i>
+      <div class="tube"><span>籤筒</span></div>
+    </div>
+    <button id="drawBtn">求 籤</button>
+
+    <article class="slip" id="slip" aria-live="polite">
+      <div class="slip-top">
+        <div class="slip-main">
+          <div class="num" id="slipNum"></div>
+          <div class="string" id="slipString"></div>
+        </div>
+        <div class="luck" id="slipLuck"></div>
+      </div>
+      <div class="verdict">
+        <span class="label">籤 解</span>
+        <span id="slipVerdict"></span>
+      </div>
+      <div class="omikuji">
+        <div><b>所求</b><span id="omWish"></span></div>
+        <div><b>行人</b><span id="omWait"></span></div>
+        <div><b>失物</b><span id="omLost"></span></div>
+      </div>
+      <p class="tie">下籤籤請繫於籤掛，勿帶回家。<br>把它留在這裡，額度重置得比較快（並沒有）。</p>
+    </article>
+
+    <p class="hint">免費，不用投錢，抽到滿意為止。</p>
+
+    <p class="censer" id="censer">距 離 重 置 &nbsp;<strong>--:--:--</strong></p>
+  </section>
+</div>
+
+<main class="reading">
+  <section class="scroll">
+    <h2>全宮籤詩一覽</h2>
+    <p class="lede">以下每一句都是真實出現過的訊息，分別來自 Claude Code 終端機、claude.ai 網頁與 API 回應。</p>
+    <ol class="list">
+      <li><b>第一籤 · 中吉籤</b><code>Approaching usage limit</code><span>紅字初現於螢幕之角，此乃預警，非懲罰。</span></li>
+      <li><b>第七籤 · 中平籤</b><code>You are out of free messages until 9 PM</code><span>免費之身，本就寄人籬下；九點復更，尚在今日之內。</span></li>
+      <li><b>第十二籤 · 中平籤</b><code>Your limit will reset at 3pm (America/Santiago)</code><span>智利之午後，非爾之午後。時區一錯，人生全錯。</span></li>
+      <li><b>第十九籤 · 下下籤</b><code>Opus weekly limit reached ∙ resets Oct 6, 1pm</code><span>五小時者小關，一週者大關，宜安分守己改用 Sonnet。</span></li>
+      <li><b>第二十三籤 · 下籤</b><code>You've hit your usage limit.</code><span>短短六字，不留餘地，不附理由。大道至簡，被擋亦然。</span></li>
+      <li><b>第三十籤 · 下籤</b><code>API Error: Rate limit reached · 429</code><span>訂閱與 API 同用一句話，教人分不清死因。</span></li>
+      <li><b>第三十六籤 · 中吉籤</b><code>Tip: Long chats cause you to reach your usage limits faster.</code><span>它早已提醒過你，是你不聽。此籤非罰，乃是回音。</span></li>
+      <li><b>第四十籤 · 下籤</b><code>/upgrade to increase your usage limit</code><span>此非籤詩，此乃業配。神明伸手，其意甚明。</span></li>
+      <li><b>第四十九籤 · 上上籤</b><code>（無訊息，額度尚存）</code><span>螢幕清淨，紅字未生，此乃上上籤，然福不長久。</span></li>
+    </ol>
+  </section>
+
+  <section class="faq">
+    <h2>三個常被問的問題</h2>
+    <dl>
+      <dt>用量上限多久重置一次？</dt>
+      <dd>訂閱方案是五小時的滾動視窗，從你當天第一則訊息開始算。上面還疊了一層每週上限，所以偶爾會看到重置時間落在好幾天後 —— 那不是壞掉，是週上限。</dd>
+      <dt>為什麼在網頁上聊天，Claude Code 也沒額度了？</dt>
+      <dd>claude.ai、Claude Code、Claude Desktop 共用同一份帳號額度。你在哪一邊用，都是從同一個桶子裡舀。</dd>
+      <dt>被擋住的當下能做什麼？</dt>
+      <dd>切換到較輕量的模型、開一個新對話把上下文砍短，或就是等。開發者可以改走 API 的用量付費。抽籤沒有用，但比乾等有趣。</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p class="offering">本宮由 <a href="https://sectools.tw/" rel="noopener">SecTools.tw</a> 供奉，收錄於<a href="https://sectools.tw/tools" rel="noopener">神奇無用工具集</a>。</p>
+  <p class="fineprint">
+    不具法律效力，也不會替你增加額度。<br>
+    籤詩內容取自真實世界的錯誤訊息，如有雷同，那就是你今天的日常。
+  </p>
+  <p class="foot-links">
+    <a href="en/" hreflang="en">English</a> ·
+    <a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">原始碼</a> ·
+    <a href="https://sectools.tw/" rel="noopener">SecTools.tw</a>
+  </p>
+</footer>
+
+<script>
+const stwater20/five-hour-temple = 'stwater20/five-hour-temple';
+
+const FORTUNES = [
+  { num:"第一籤", luck:"中吉籤", tier:"good",
+    text:"Approaching usage limit · /model to use best available model",
+    verdict:"紅字初現於螢幕之角，此乃預警，非懲罰。<br>速速 commit，莫待無花空折枝。",
+    wish:"趁現在，可成", wait:"五小時後來", lost:"尚未遺失，快存檔" },
+  { num:"第七籤", luck:"中平籤", tier:"mid",
+    text:"You are out of free messages until 9 PM",
+    verdict:"免費之身，本就寄人籬下。<br>九點復更，尚在今日之內，可謂仁慈。",
+    wish:"晚間可成", wait:"九時來", lost:"在冰箱，先去吃飯" },
+  { num:"第十二籤", luck:"中平籤", tier:"mid",
+    text:"Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)",
+    verdict:"智利之午後，非爾之午後。<br>時區一錯，人生全錯，此籤主迷惘。",
+    wish:"時候未到", wait:"會來，但你算錯了", lost:"你的時區" },
+  { num:"第十九籤", luck:"下下籤", tier:"bad",
+    text:"Opus weekly limit reached ∙ resets Oct 6, 1pm",
+    verdict:"五小時者小關，一週者大關。<br>此籤主七日之刑，宜安分守己，改用 Sonnet。",
+    wish:"七日後再議", wait:"十月六日", lost:"這一整週" },
+  { num:"第二十三籤", luck:"下籤", tier:"bad",
+    text:"You've hit your usage limit.",
+    verdict:"短短六字，不留餘地，不附理由。<br>大道至簡，被擋亦然。",
+    wish:"不成", wait:"不來", lost:"尋不著" },
+  { num:"第三十籤", luck:"下籤", tier:"bad",
+    text:"API Error: Rate limit reached  ·  429 rate_limit_error",
+    verdict:"訂閱與 API 同用一句話，教人分不清死因。<br>此籤主錯亂，宜先查明自己走的是哪條路。",
+    wish:"查明後可成", wait:"來錯了門", lost:"死因" },
+  { num:"第三十六籤", luck:"中吉籤", tier:"good",
+    text:"Tip: Long chats cause you to reach your usage limits faster.",
+    verdict:"它早已提醒過你，是你不聽。<br>此籤非罰，乃是回音。",
+    wish:"換個對話則成", wait:"早已在門口", lost:"上下文，開新的吧" },
+  { num:"第四十籤", luck:"下籤", tier:"bad",
+    text:"/upgrade to increase your usage limit",
+    verdict:"此非籤詩，此乃業配。<br>神明伸手，其意甚明。",
+    wish:"花錢可成", wait:"業務來", lost:"你的錢包" },
+  { num:"第四十九籤", luck:"上上籤", tier:"good",
+    text:"// 無訊息 · 額度尚存",
+    verdict:"螢幕清淨，紅字未生，此乃上上籤。<br>然福不長久，宜即刻用之。",
+    wish:"即刻可成", wait:"立刻來", lost:"無" }
+];
+
+const LABELS = { again:"再 求 一 支", reset:"距 離 重 置 &nbsp;" };
+</script>
+<script src="app.js"></script>
+</body>
+</html>

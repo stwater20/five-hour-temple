@@ -7,7 +7,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/"/>
     <lastmod>2026-12-25</lastmod>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://five-hour-temple.sectools.tw/en/</loc>
@@ -15,6 +14,299 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/"/>
     <lastmod>2026-12-25</lastmod>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/approaching-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/approaching-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/approaching-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/approaching-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/approaching-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/approaching-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/approaching-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/approaching-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/session-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/session-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/session-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/session-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/session-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/session-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/session-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/session-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/weekly-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/weekly-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/weekly-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/weekly-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/weekly-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/weekly-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/weekly-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/weekly-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/context-limit-reached/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/context-limit-reached/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/context-limit-reached/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/context-limit-reached/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/context-limit-reached/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/context-limit-reached/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/context-limit-reached/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/context-limit-reached/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/529-overloaded/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/529-overloaded/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/529-overloaded/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/529-overloaded/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/529-overloaded/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/529-overloaded/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/529-overloaded/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/529-overloaded/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/out-of-free-messages/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/out-of-free-messages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/out-of-free-messages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/out-of-free-messages/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/out-of-free-messages/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/out-of-free-messages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/out-of-free-messages/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/out-of-free-messages/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/prompt-is-too-long/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/prompt-is-too-long/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/prompt-is-too-long/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/prompt-is-too-long/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/prompt-is-too-long/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/prompt-is-too-long/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/prompt-is-too-long/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/prompt-is-too-long/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/server-temporarily-limiting-requests/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/server-temporarily-limiting-requests/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/server-temporarily-limiting-requests/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/server-temporarily-limiting-requests/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/server-temporarily-limiting-requests/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/server-temporarily-limiting-requests/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/server-temporarily-limiting-requests/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/server-temporarily-limiting-requests/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/credit-balance-too-low/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/credit-balance-too-low/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/credit-balance-too-low/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/credit-balance-too-low/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/credit-balance-too-low/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/credit-balance-too-low/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/credit-balance-too-low/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/credit-balance-too-low/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/capacity-constraints/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/capacity-constraints/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/capacity-constraints/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/capacity-constraints/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/capacity-constraints/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/capacity-constraints/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/capacity-constraints/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/capacity-constraints/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/reset-time-timezone/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/reset-time-timezone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/reset-time-timezone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/reset-time-timezone/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/reset-time-timezone/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/reset-time-timezone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/reset-time-timezone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/reset-time-timezone/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/500-internal-server-error/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/500-internal-server-error/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/500-internal-server-error/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/500-internal-server-error/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/500-internal-server-error/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/500-internal-server-error/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/500-internal-server-error/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/500-internal-server-error/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/not-logged-in/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/not-logged-in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/not-logged-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/not-logged-in/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/not-logged-in/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/not-logged-in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/not-logged-in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/not-logged-in/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/response-incomplete/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/response-incomplete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/response-incomplete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/response-incomplete/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/response-incomplete/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/response-incomplete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/response-incomplete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/response-incomplete/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/unable-to-connect-to-api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/unable-to-connect-to-api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/unable-to-connect-to-api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/unable-to-connect-to-api/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/unable-to-connect-to-api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/unable-to-connect-to-api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/unable-to-connect-to-api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/unable-to-connect-to-api/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/wrapping-up/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/wrapping-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/wrapping-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/wrapping-up/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/wrapping-up/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/wrapping-up/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/wrapping-up/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/wrapping-up/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/opus-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/opus-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/opus-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/opus-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/opus-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/opus-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/opus-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/opus-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/429-rate-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/429-rate-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/429-rate-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/429-rate-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/429-rate-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/429-rate-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/429-rate-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/429-rate-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/monthly-spend-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/monthly-spend-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/monthly-spend-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/monthly-spend-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/monthly-spend-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/monthly-spend-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/monthly-spend-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/monthly-spend-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/why-usage-runs-out-fast/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/why-usage-runs-out-fast/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/why-usage-runs-out-fast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/why-usage-runs-out-fast/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/why-usage-runs-out-fast/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/why-usage-runs-out-fast/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/why-usage-runs-out-fast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/why-usage-runs-out-fast/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/errors/usage-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/usage-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/usage-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/usage-limit/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://five-hour-temple.sectools.tw/en/errors/usage-limit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/usage-limit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/usage-limit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/usage-limit/"/>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

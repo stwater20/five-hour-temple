@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Claude &quot;usage limit reached&quot;: find out which limit you hit | Five-Hour Temple</title>
+<meta name="description" content="You reached a usage limit, but this message does not say which. The five-hour, weekly, single-model and spending limits all have different fixes, so check before you wait.">
+<link rel="canonical" href="https://five-hour-temple.sectools.tw/en/errors/usage-limit/">
+<link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/errors/usage-limit/">
+<link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/errors/usage-limit/">
+<link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/errors/usage-limit/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="SecTools.tw">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Five-Hour Temple">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:title" content="Claude &quot;usage limit reached&quot;: find out which limit you hit">
+<meta property="og:description" content="You reached a usage limit, but this message does not say which. The five-hour, weekly, single-model and spending limits all have different fixes, so check before you wait.">
+<meta property="og:url" content="https://five-hour-temple.sectools.tw/en/errors/usage-limit/">
+<meta property="og:image" content="https://five-hour-temple.sectools.tw/og/usage-limit-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude &quot;usage limit reached&quot;: find out which limit you hit">
+<meta name="twitter:description" content="You reached a usage limit, but this message does not say which. The five-hour, weekly, single-model and spending limits all have different fixes, so check before you wait.">
+<meta name="twitter:image" content="https://five-hour-temple.sectools.tw/og/usage-limit-en.jpg">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23C4261D'/><path d='M16 4l11 12-11 12L5 16z' fill='%23F7CCC8'/><path d='M16 9v14M11 13h10M12 19h8' stroke='%238A1420' stroke-width='2.4'/></svg>">
+<meta name="theme-color" content="#0B1917" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#D7E1DA" media="(prefers-color-scheme: light)">
+<script>
+(function(){
+  var t;
+  try{ t = localStorage.getItem('temple-theme'); }catch(e){}
+  if(t !== 'light' && t !== 'dark'){
+    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+  document.documentElement.classList.add('js');
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../style.css">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "headline": "Claude \"usage limit reached\": find out which limit you hit",
+   "description": "You reached a usage limit, but this message does not say which. The five-hour, weekly, single-model and spending limits all have different fixes, so check before you wait.",
+   "inLanguage": "en",
+   "url": "https://five-hour-temple.sectools.tw/en/errors/usage-limit/",
+   "mainEntityOfPage": "https://five-hour-temple.sectools.tw/en/errors/usage-limit/",
+   "image": "https://five-hour-temple.sectools.tw/og/usage-limit-en.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@type": "Organization",
+    "name": "SecTools.tw",
+    "url": "https://sectools.tw/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "SecTools.tw",
+    "url": "https://sectools.tw/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "The Five-Hour Temple",
+     "item": "https://five-hour-temple.sectools.tw/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Claude \"usage limit reached\": find out which limit you hit",
+     "item": "https://five-hour-temple.sectools.tw/en/errors/usage-limit/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc">
+<nav class="topbar">
+  <a class="chip brand" href="../../">The Five-Hour Temple</a>
+  <div class="tools">
+    <button class="chip" id="themeBtn" type="button" aria-label="Toggle day and night" title="Toggle day and night"><span class="night">夜</span><span class="day">日</span></button>
+    <a class="chip" href="../../../errors/usage-limit/" hreflang="zh-Hant">中文</a>
+    <a class="chip star" href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener" aria-label="Star this project on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.4 4.87 5.35.78-3.87 3.78.91 5.32L8 12.5l-4.79 2.5.91-5.32L.25 5.9l5.35-.78z"/></svg><span>Star</span><b id="starCount"></b></a>
+  </div>
+</nav>
+
+<div class="eaves" aria-hidden="true"></div>
+<main class="errmain">
+<article class="err">
+  <h1>Claude &quot;usage limit reached&quot;: find out which limit you hit</h1>
+  <code class="term">You&#x27;ve hit your usage limit</code>
+  <p class="ans">You reached a usage limit, but this message does not say which. The five-hour, weekly, single-model and spending limits all have different fixes, so check before you wait.</p>
+  <dl class="facts"><div><dt>Type</dt><dd>Usage limit, type not stated</dd></div><div><dt>Does switching models help?</dt><dd>Only for a single-model limit</dd></div><div><dt>Does it clear by itself?</dt><dd>Yes, depending on the type</dd></div></dl>
+  <h2>What to do</h2>
+  <ol><li>Run /usage, or open Settings &gt; Usage on claude.ai, and see which bar is full.</li><li>Five-hour limit: wait for the reset, five hours at most.</li><li>Weekly limit: wait for your fixed weekly reset, or turn on usage credits.</li><li>Only Opus or Sonnet: use /model to switch to another family.</li><li>Blocked although nothing looks full? Others have reported this on GitHub. Send yours with /feedback.</li></ol>
+  <h2>It can also read</h2>
+  <ul class="vars"><li><code>You&#x27;ve hit your limit · resets 11am (America/Chicago)</code></li><li><code>Claude usage limit reached.</code></li><li><code>Claude AI usage limit reached</code></li></ul>
+  <h2>Sources</h2>
+  <p class="small"><a href="https://github.com/anthropics/claude-code/issues/63700" target="_blank" rel="noopener">claude-code issue 63700</a>, <a href="https://code.claude.com/docs/en/errors" target="_blank" rel="noopener">Claude Code error reference</a>, <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" target="_blank" rel="noopener">Claude Help Center</a><br>Checked in December 2026. Wording and rules change, so the official docs win.</p>
+</article>
+<aside>
+  <p class="small">At the temple, this message is</p>
+  <article class="slip" data-tier="bad"><header><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 41V20L24 7l16 13v21M16 41V25h16v16M24 25v16M5 41h38M21 33h.1M27 33h.1"/></svg><div><span>The Five-Hour Temple</span><p class="num">No. 23</p></div><strong>Misfortune</strong></header>
+<p class="poem"><span>Five plain words, and not one more;</span><span>no why, no when, just a shut front door.</span><span>The great truths come without a note:</span><span>the blocked already know what they wrote.</span></p>
+<code class="msg">You&#x27;ve hit your usage limit</code>
+<dl><div><dt>What you seek</dt><dd>Not granted</dd></div><div><dt>The traveller</dt><dd>Does not come</dd></div><div><dt>Lost item</dt><dd>Not found</dd></div></dl></article>
+  <a class="btn" href="../../#altar">Draw a fortune at the temple</a>
+</aside>
+<section class="rel"><h2>Related messages</h2><ul><li><a href="../session-limit/"><code>You&#x27;ve hit your session limit · resets 3:45pm</code><span>&quot;You&#x27;ve hit your session limit&quot; in Claude: what it means and what to do</span></a></li><li><a href="../weekly-limit/"><code>You&#x27;ve hit your weekly limit · resets Mon 12:00am</code><span>&quot;You&#x27;ve hit your weekly limit&quot; in Claude: when does it reset?</span></a></li><li><a href="../opus-limit/"><code>Opus weekly limit reached ∙ resets Oct 6, 1pm</code><span>&quot;You&#x27;ve hit your Opus limit&quot; in Claude: switch models and keep going</span></a></li></ul></section>
+</main>
+<footer>
+  <p>Offered at <a href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a>, filed under <a href="https://sectools.tw/tools" rel="noopener">gloriously useless tools</a>.</p>
+  <p class="small">Not affiliated with Anthropic, legally meaningless, and it will not raise your quota.<br>Plan rules change, so trust the official docs. Explanations checked in December 2026.</p>
+  <p class="links"><a href="../../../errors/usage-limit/" hreflang="zh-Hant">中文</a><a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">Source</a><a class="st-coffee" href="https://sectools.tw/en/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>Donate</span></a></p>
+</footer>
+
+<script src="../../../app.js" defer></script>
+</body>
+</html>

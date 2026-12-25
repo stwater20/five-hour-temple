@@ -55,6 +55,12 @@ $('themeBtn').addEventListener('click', () => {
   try { localStorage.setItem('temple-theme', t); } catch {}
 });
 
+fetch(`https://api.github.com/repos/${REPO_SLUG}`)
+  .then(r => r.ok ? r.json() : null)
+  .then(d => { if (d) $('starCount').textContent = d.stargazers_count; })
+  .catch(() => {});
+if (!$('scene')) return; // 說明頁只需要日夜切換和星星數
+
 /* ── 籤紙 ── */
 const box = $('slipBox');
 let openN = 0;
@@ -105,16 +111,16 @@ async function shake() {
   }
   btn.disabled = true;
   scene.classList.remove('picked');
-  scene.classList.add('shaking');
+  scene.classList.add('shaking'); scene.parentNode.classList.add('praying');
   show(S.shaking);
   await wait(1500);
   do pick = 1 + Math.floor(Math.random() * drawers.length); while (pick === last);
   last = pick;
-  scene.classList.remove('shaking');
+  scene.classList.remove('shaking'); scene.parentNode.classList.remove('praying');
   scene.classList.add('picked');
   await wait(450);
   phase = 'toss';
-  show(S.stick(byN(pick).querySelector('h3').textContent), S.toss);
+  show(S.stick(byN(pick).querySelector('.num').textContent), S.toss);
   btn.disabled = false;
 }
 async function toss() {
@@ -143,6 +149,7 @@ async function toss() {
     scene.classList.remove('picked');
     show(S.ask, S.draw);
     btn.disabled = false;
+    if (pick === 24) dispatchEvent(new Event('temple:blessing'));
     openSlip(pick);
     return;
   }
@@ -175,7 +182,9 @@ function flash(el, text) {
 }
 $('linkBtn').addEventListener('click', async e => {
   const el = e.currentTarget;
-  try { await navigator.clipboard.writeText(`${location.origin}${location.pathname}#q${openN}`); flash(el, S.copied); }
+  try {
+    const page = byN(openN).dataset.page;
+    await navigator.clipboard.writeText(new URL(page || `#q${openN}`, location.origin + location.pathname).href); flash(el, S.copied); }
   catch { flash(el, S.copyFail); }
 });
 
@@ -198,11 +207,13 @@ async function slipImage(n) {
   c.fillStyle = '#F7CCC8'; c.fillRect(0, 0, W, H);
   c.strokeStyle = c.fillStyle = '#8A1420'; c.lineWidth = 6;
   c.strokeRect(54, 54, W - 108, 1250);
+  c.lineWidth = 2; c.strokeRect(38, 38, W - 76, 1282); c.lineWidth = 6;
+  c.save(); c.translate(80, 76); c.scale(2.9, 2.9); c.lineWidth = 2.4; c.lineCap = c.lineJoin = 'round'; c.stroke(new Path2D(el.querySelector('.ico path').getAttribute('d'))); c.restore();
   const rule = y => { c.beginPath(); c.moveTo(54, y); c.lineTo(W - 54, y); c.stroke(); };
   c.textBaseline = 'middle';
-  c.font = `400 40px ${kai}`; c.fillText(q('header span'), 96, 112);
-  c.font = `700 64px ${kai}`; c.fillText(q('h3'), 96, 180);
-  c.textAlign = 'right'; c.font = `700 ${ZH ? 124 : 44}px ${kai}`; c.fillText(q('header strong'), W - 96, 146);
+  c.font = `400 40px ${kai}`; c.fillText(q('header span'), 246, 112);
+  c.font = `700 64px ${kai}`; c.fillText(q('.num'), 246, 180);
+  c.textAlign = 'right'; c.font = `700 ${ZH ? 124 : 40}px ${kai}`; c.fillText(q('header strong'), W - 96, 146);
   rule(236);
   c.textAlign = 'center';
   if (ZH) {
@@ -379,8 +390,4 @@ new ResizeObserver(() => { const w = led.clientWidth; if (w !== lastW) { if (!la
 /* ── 開門 ── */
 paintSeen(); tick(); fromHash();
 requestAnimationFrame(run);
-fetch(`https://api.github.com/repos/${REPO_SLUG}`)
-  .then(r => r.ok ? r.json() : null)
-  .then(d => { if (d) $('starCount').textContent = d.stargazers_count; })
-  .catch(() => {});
 })();

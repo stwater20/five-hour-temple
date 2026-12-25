@@ -10,7 +10,8 @@ A Taiwanese temple oracle for the usage-limit and error messages Claude shows.
 - **求籤**：搖籤筒，再擲筊。聖筊才給籤詩，笑筊重擲，陰筊重抽。五小時內求滿五支，本宮也會擋你。
 - **籤詩櫃**：二十四支籤，每支有七言籤詩、白話解釋和出處。貼上你看到的錯誤訊息，就會找到對應的那一格。
 - **香爐**：從第一則訊息開始倒數五小時，或照訊息上的重置時間倒數。時間只存在瀏覽器裡。
-- **分享**：籤詩可存成圖片，也有自己的連結，例如 `/#q19`。
+- **說明頁**：每一句錯誤訊息都有自己的頁面，例如 [`/errors/session-limit/`](https://five-hour-temple.sectools.tw/errors/session-limit/)，寫明換模型有沒有用、會不會自己恢復、該怎麼做。
+- **分享**：籤詩可存成圖片，複製連結會帶到那一句的說明頁。
 
 訊息出自 Claude Code 官方錯誤文件、Claude 支援中心與公開的 GitHub issue。第七籤與第二十二籤來自早期 claude.ai，查無公開出處，籤上有註明。
 
@@ -18,22 +19,26 @@ A Taiwanese temple oracle for the usage-limit and error messages Claude shows.
 
 | 檔案 | 用途 |
 |---|---|
-| `index.html` | 繁體中文版，籤詩內容都在裡面 |
-| `en/index.html` | English version |
+| `tools/fortunes.py` | 二十四支籤的內容（中英） |
+| `tools/errors.py` | 每句錯誤訊息的說明與解法（中英） |
+| `tools/art.py` | 屋頂、龍、窗、神桌、香爐的 SVG |
+| `tools/build.py` | 產生所有 HTML 和 `sitemap.xml` |
+| `tools/og.py` | 產生分享縮圖 `og/*.jpg`、`og.png` |
 | `style.css` | 共用樣式，日夜兩套 |
 | `app.js` | 求籤、擲筊、跑馬燈、計時、搜尋、存圖 |
-| `og.png` | 分享用縮圖 |
-| `robots.txt` / `sitemap.xml` | SEO |
+| `scene.js` | 天空、街景、燈籠，純裝飾 |
 
-沒有建置流程，沒有依賴。丟到 GitHub Pages 就能跑。
+`index.html`、`en/`、`errors/` 都是產生出來的，請不要直接改。網站本身沒有依賴，丟到 GitHub Pages 就能跑。
 
-## 加新籤
+## 改內容
 
-兩個 HTML 各複製一個 `<li class="drawer">`，改掉內容即可，`app.js` 會自己讀到。
+改 `tools/` 裡的資料，再跑一次：
 
-- `id="q25"`、`data-n="25"`：編號，兩邊要一致。
-- `data-k`：搜尋用的關鍵字，小寫，用 `|` 分隔。
-- 最後把 `已求得 0 / 24` 的總數加一。
+```bash
+python3 tools/build.py
+```
+
+只需要 Python 3。分享縮圖另外需要 Chrome 和 Pillow，做法寫在 `tools/og.py` 開頭。
 
 看到櫃子裡沒有的訊息，歡迎[開 issue](https://github.com/stwater20/five-hour-temple/issues/new)。
 

@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>The Five-Hour Temple — Draw a Claude Rate Limit Oracle | SecTools.tw</title>
-<meta name="description" content="Shake the tube and see which usage-limit message Claude blocks you with today. Real strings from Claude Code, claude.ai and the API, each with a fortune, a wish, and a lost item.">
+<title>The Five-Hour Temple: Claude Usage Limit Messages, Explained by Oracle | SecTools.tw</title>
+<meta name="description" content="Shake the tube, toss the moon blocks, and see which message Claude blocks you with today. 24 usage-limit and error messages from Claude Code, claude.ai and the API, each with a verse, a plain explanation and what to do, plus a five-hour reset timer.">
 <link rel="canonical" href="https://five-hour-temple.sectools.tw/en/">
 <link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/">
 <link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/">
@@ -17,269 +17,393 @@
 <meta property="og:site_name" content="The Five-Hour Temple">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_TW">
-<meta property="og:title" content="The Five-Hour Temple — Draw a Claude Rate Limit Oracle">
-<meta property="og:description" content="Shake the tube and see which usage-limit message Claude blocks you with today.">
+<meta property="og:title" content="The Five-Hour Temple: Draw a Claude Rate Limit Oracle">
+<meta property="og:description" content="Shake the tube, toss the moon blocks, and see which message Claude blocks you with today.">
 <meta property="og:url" content="https://five-hour-temple.sectools.tw/en/">
 <meta property="og:image" content="https://five-hour-temple.sectools.tw/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Five-Hour Temple — Draw a Claude Rate Limit Oracle">
-<meta name="twitter:description" content="Shake the tube and see which usage-limit message Claude blocks you with today.">
+<meta name="twitter:title" content="The Five-Hour Temple: Draw a Claude Rate Limit Oracle">
+<meta name="twitter:description" content="Shake the tube, toss the moon blocks, and see which message Claude blocks you with today.">
 <meta name="twitter:image" content="https://five-hour-temple.sectools.tw/og.png">
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23171310'/><g fill='%23D0342C'><path d='M4 8h24v3H4z'/><rect x='6' y='13' width='20' height='2.2'/><rect x='9' y='11' width='3' height='16'/><rect x='20' y='11' width='3' height='16'/></g></svg>">
-<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23C4261D'/><path d='M16 4l11 12-11 12L5 16z' fill='%23F7CCC8'/><path d='M16 9v14M11 13h10M12 19h8' stroke='%238A1420' stroke-width='2.4'/></svg>">
+<meta name="theme-color" content="#0B1917" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#D7E1DA" media="(prefers-color-scheme: light)">
 <script>
 (function(){
   var t;
   try{ t = localStorage.getItem('temple-theme'); }catch(e){}
   if(t !== 'light' && t !== 'dark'){
-    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
   }
   document.documentElement.setAttribute('data-theme', t);
+  document.documentElement.classList.add('js');
 })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://five-hour-temple.sectools.tw/#website-en",
+   "url": "https://five-hour-temple.sectools.tw/en/",
+   "name": "The Five-Hour Temple",
+   "inLanguage": "en",
+   "publisher": {
+    "@type": "Organization",
+    "name": "SecTools.tw",
+    "url": "https://sectools.tw/"
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "name": "The Five-Hour Temple: Rate Limit Oracle",
+   "url": "https://five-hour-temple.sectools.tw/en/",
+   "applicationCategory": "EntertainmentApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "description": "A temple oracle that explains the usage-limit and error messages Claude shows across its interfaces.",
+   "isPartOf": {
+    "@id": "https://five-hour-temple.sectools.tw/#website-en"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
     {
-      "@type":"WebSite",
-      "@id":"https://five-hour-temple.sectools.tw/#website-en",
-      "url":"https://five-hour-temple.sectools.tw/en/",
-      "name":"The Five-Hour Temple",
-      "inLanguage":"en",
-      "publisher":{"@type":"Organization","name":"SecTools.tw","url":"https://sectools.tw/"}
+     "@type": "Question",
+     "name": "How often does a Claude usage limit reset?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The five-hour limit starts with your first message and resets in full five hours later. A weekly limit sits on top and resets at a fixed time each week, which is why a reset can land several days away."
+     }
     },
     {
-      "@type":"WebApplication",
-      "name":"The Five-Hour Temple — Rate Limit Oracle",
-      "url":"https://five-hour-temple.sectools.tw/en/",
-      "applicationCategory":"EntertainmentApplication",
-      "operatingSystem":"Any",
-      "browserRequirements":"Requires JavaScript",
-      "description":"A temple oracle take on the usage-limit messages Claude actually shows across its interfaces.",
-      "isPartOf":{"@id":"https://five-hour-temple.sectools.tw/#website-en"},
-      "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+     "@type": "Question",
+     "name": "Why did chatting on the web use up Claude Code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "claude.ai, Claude Code and Claude Desktop share one account allowance, so usage anywhere counts toward the same limit."
+     }
     },
     {
-      "@type":"FAQPage",
-      "mainEntity":[
-        {"@type":"Question","name":"How often does a Claude usage limit reset?",
-         "acceptedAnswer":{"@type":"Answer","text":"Subscription plans use a rolling five-hour window that starts with your first message of the session. A separate weekly cap sits on top, which is why a reset time can sometimes land several days away."}},
-        {"@type":"Question","name":"Why does chatting on the web drain Claude Code?",
-         "acceptedAnswer":{"@type":"Answer","text":"claude.ai, Claude Code and Claude Desktop all draw from the same account-level allowance, so usage anywhere counts toward the same limit."}},
-        {"@type":"Question","name":"What can I do when I hit the limit?",
-         "acceptedAnswer":{"@type":"Answer","text":"Switch to a lighter model, start a fresh conversation to shorten the context, or wait for the window to reset. Developers can move to pay-as-you-go API usage."}}
-      ]
+     "@type": "Question",
+     "name": "Does switching models help when I am blocked?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the message. The session and weekly limits are shared by all models, so switching does nothing. If the message names Opus or Sonnet, use /model to pick one outside that family and carry on."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can I do besides wait?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Turn on usage credits, or use the API with pay-as-you-go billing. Starting a new chat for each new topic makes your allowance last longer. Shaking the tube does nothing, but it beats watching the clock."
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
-<style>
-/* SecTools.tw support */
-.st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: 100%; padding: 16px 0 0; }
-a.st-coffee {
-  display: inline-flex; align-items: center; justify-content: center;
-  box-sizing: border-box; max-width: 100%; width: fit-content; min-height: 44px;
-  padding: 8px; gap: 6px; border: 0; border-radius: 4px;
-  background: transparent; color: inherit; text-decoration: none; text-transform: none;
-  font: 500 14px/1.4 system-ui, sans-serif; letter-spacing: normal; white-space: nowrap;
-}
-a.st-coffee svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; }
-a.st-coffee span { font: inherit; color: inherit; letter-spacing: inherit; }
-a.st-coffee:hover { background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-a.st-coffee:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-@media print { .st-support, a.st-coffee { display: none; } }
-</style>
 </head>
 <body>
-
-<div class="banner-top" aria-hidden="true">
-  <div class="band"></div>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <div class="denglong l"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
-  <div class="denglong r"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
-</div>
-
 <a class="skip" href="#altar">Skip to the tube</a>
 
 <nav class="topbar">
-  <a class="brand" href="https://sectools.tw/tools" rel="noopener">SecTools<span>.tw</span></a>
-  <div class="topbar-right">
-    <button class="theme" id="themeBtn" type="button" aria-label="Toggle day and night" title="Toggle day and night"><span class="night">夜</span><span class="day">日</span></button>
-    <a class="lang" href="../" hreflang="zh-Hant">中文</a>
-    <a class="star" id="starBtn" href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener" aria-label="Star this project on GitHub">
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.4 4.87 5.35.78-3.87 3.78.91 5.32L8 12.5l-4.79 2.5.91-5.32L.25 5.9l5.35-.78z"/></svg>
-      <span>Star</span><b id="starCount">·</b>
-    </a>
+  <a class="brand" href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a>
+  <div class="tools">
+    <button class="chip" id="themeBtn" type="button" aria-label="Toggle day and night" title="Toggle day and night"><span class="night">夜</span><span class="day">日</span></button>
+    <a class="chip" href="../" hreflang="zh-Hant">中文</a>
+    <a class="chip star" href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener" aria-label="Star this project on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.4 4.87 5.35.78-3.87 3.78.91 5.32L8 12.5l-4.79 2.5.91-5.32L.25 5.9l5.35-.78z"/></svg><span>Star</span><b id="starCount"></b></a>
   </div>
 </nav>
 
-<div class="grounds">
-<header class="hero">
-  <div class="temple">
-    <svg class="roof" viewBox="0 0 320 100" role="img" aria-label="A swallowtail temple eave">
-      <!-- 燕尾脊: sags in the middle, tips sweep up -->
-      <path class="tile" d="M6 22 Q160 54 314 22 L314 37 Q160 69 6 37 Z"/>
-      <path class="tile" d="M6 37 L1 8 L21 29 Z"/>
-      <path class="tile" d="M314 37 L319 8 L299 29 Z"/>
-      <!-- 剪黏 -->
-      <rect class="jade" x="126" y="44" width="14" height="5" rx="1"/>
-      <rect class="jade" x="180" y="44" width="14" height="5" rx="1"/>
-      <!-- 中脊寶珠 -->
-      <circle class="gold" cx="160" cy="42" r="7"/>
-      <path class="gold" d="M160 28 l4.5 9 h-9 z"/>
-      <!-- 簷: the eave, low at the centre and lifting at the corners -->
-      <path class="tile-dark" d="M34 52 Q160 88 286 52 L286 66 Q160 102 34 66 Z"/>
-      <path class="eave" d="M40 68 Q160 100 280 68 L280 73 Q160 105 40 73 Z"/>
-      <!-- 瓦當 -->
-      <g class="gold">
-        <circle cx="62" cy="77" r="3.6"/><circle cx="95" cy="84" r="3.6"/>
-        <circle cx="128" cy="88" r="3.6"/><circle cx="160" cy="89" r="3.6"/>
-        <circle cx="192" cy="88" r="3.6"/><circle cx="225" cy="84" r="3.6"/>
-        <circle cx="258" cy="77" r="3.6"/>
-      </g>
-    </svg>
+<header class="temple" id="altar">
+  <svg class="roof" viewBox="0 0 1200 184" aria-hidden="true" focusable="false"><polygon class="r-tile" points="114,63 138,71 163,78 187,84 211,89 236,94 260,98 284,101 308,104 333,106 357,108 381,109 406,110 430,111 454,111 478,112 503,112 527,112 551,112 576,112 600,112 624,112 649,112 673,112 697,112 722,112 746,111 770,111 794,110 819,109 843,108 867,106 892,104 916,101 940,98 964,94 989,89 1013,84 1037,78 1062,71 1086,63 1162,126 1134,132 1106,137 1078,141 1050,146 1022,149 993,152 965,155 937,157 909,159 881,161 853,162 825,163 797,164 769,165 740,165 712,166 684,166 656,166 628,166 600,166 572,166 544,166 516,166 488,166 460,165 431,165 403,164 375,163 347,162 319,161 291,159 263,157 235,155 207,152 178,149 150,146 122,141 94,137 66,132 38,126"/><path class="r-rib" d="M114 63L38 126M138 71L66 132M163 78L94 137M187 84L122 141M211 89L150 146M236 94L178 149M260 98L207 152M284 101L235 155M308 104L263 157M333 106L291 159M357 108L319 161M381 109L347 162M406 110L375 163M430 111L403 164M454 111L431 165M478 112L460 165M503 112L488 166M527 112L516 166M551 112L544 166M576 112L572 166M600 112L600 166M624 112L628 166M649 112L656 166M673 112L684 166M697 112L712 166M722 112L740 165M746 111L769 165M770 111L797 164M794 110L825 163M819 109L853 162M843 108L881 161M867 106L909 159M892 104L937 157M916 101L965 155M940 98L993 152M964 94L1022 149M989 89L1050 146M1013 84L1078 141M1037 78L1106 137M1062 71L1134 132M1086 63L1162 126"/><polygon class="r-eave" points="38,126 66,132 94,137 122,141 150,146 178,149 207,152 235,155 263,157 291,159 319,161 347,162 375,163 403,164 431,165 460,165 488,166 516,166 544,166 572,166 600,166 628,166 656,166 684,166 712,166 740,165 769,165 797,164 825,163 853,162 881,161 909,159 937,157 965,155 993,152 1022,149 1050,146 1078,141 1106,137 1134,132 1162,126 1162,135 1134,141 1106,146 1078,150 1050,155 1022,158 993,161 965,164 937,166 909,168 881,170 853,171 825,172 797,173 769,174 740,174 712,175 684,175 656,175 628,175 600,175 572,175 544,175 516,175 488,175 460,174 431,174 403,173 375,172 347,171 319,170 291,168 263,166 235,164 207,161 178,158 150,155 122,150 94,146 66,141 38,135"/><g class="r-cap"><circle cx="38" cy="131" r="7"/><circle cx="66" cy="137" r="7"/><circle cx="94" cy="142" r="7"/><circle cx="122" cy="146" r="7"/><circle cx="150" cy="151" r="7"/><circle cx="178" cy="154" r="7"/><circle cx="207" cy="157" r="7"/><circle cx="235" cy="160" r="7"/><circle cx="263" cy="162" r="7"/><circle cx="291" cy="164" r="7"/><circle cx="319" cy="166" r="7"/><circle cx="347" cy="167" r="7"/><circle cx="375" cy="168" r="7"/><circle cx="403" cy="169" r="7"/><circle cx="431" cy="170" r="7"/><circle cx="460" cy="170" r="7"/><circle cx="488" cy="171" r="7"/><circle cx="516" cy="171" r="7"/><circle cx="544" cy="171" r="7"/><circle cx="572" cy="171" r="7"/><circle cx="600" cy="171" r="7"/><circle cx="628" cy="171" r="7"/><circle cx="656" cy="171" r="7"/><circle cx="684" cy="171" r="7"/><circle cx="712" cy="171" r="7"/><circle cx="740" cy="170" r="7"/><circle cx="769" cy="170" r="7"/><circle cx="797" cy="169" r="7"/><circle cx="825" cy="168" r="7"/><circle cx="853" cy="167" r="7"/><circle cx="881" cy="166" r="7"/><circle cx="909" cy="164" r="7"/><circle cx="937" cy="162" r="7"/><circle cx="965" cy="160" r="7"/><circle cx="993" cy="157" r="7"/><circle cx="1022" cy="154" r="7"/><circle cx="1050" cy="151" r="7"/><circle cx="1078" cy="146" r="7"/><circle cx="1106" cy="142" r="7"/><circle cx="1134" cy="137" r="7"/><circle cx="1162" cy="131" r="7"/></g><polygon class="r-ridge" points="6,8 26,17 46,26 65,33 85,40 105,47 125,53 145,58 164,63 184,67 204,71 224,74 244,77 263,80 283,82 303,84 323,86 343,87 362,88 382,89 402,90 422,91 442,91 461,91 481,92 501,92 521,92 541,92 560,92 580,92 600,92 620,92 640,92 659,92 679,92 699,92 719,92 739,91 758,91 778,91 798,90 818,89 838,88 857,87 877,86 897,84 917,82 937,80 956,77 976,74 996,71 1016,67 1036,63 1055,58 1075,53 1095,47 1115,40 1135,33 1154,26 1174,17 1194,8 1180,16 1161,27 1141,37 1122,46 1103,54 1083,62 1064,69 1045,75 1025,81 1006,86 987,90 967,94 948,97 929,100 909,103 890,105 871,107 851,109 832,110 813,111 793,112 774,112 755,113 735,113 716,114 697,114 677,114 658,114 639,114 619,114 600,114 581,114 561,114 542,114 523,114 503,114 484,114 465,113 445,113 426,112 407,112 387,111 368,110 349,109 329,107 310,105 291,103 271,100 252,97 233,94 213,90 194,86 175,81 155,75 136,69 117,62 97,54 78,46 59,37 39,27 20,16"/><path class="r-ridge" d="M88 54Q52 52 16 36Q58 74 142 78ZM1112 54Q1148 52 1184 36Q1142 74 1058 78Z"/><path class="c4" d="M122 52l9 6l-9 6l-9 -6z"/><path class="c1" d="M159 63l9 6l-9 6l-9 -6z"/><path class="c2" d="M196 72l9 6l-9 6l-9 -6z"/><path class="c3" d="M232 79l9 6l-9 6l-9 -6z"/><path class="c4" d="M269 84l9 6l-9 6l-9 -6z"/><path class="c1" d="M306 89l9 6l-9 6l-9 -6z"/><path class="c2" d="M343 92l9 6l-9 6l-9 -6z"/><path class="c3" d="M380 94l9 6l-9 6l-9 -6z"/><path class="c4" d="M416 95l9 6l-9 6l-9 -6z"/><path class="c1" d="M453 96l9 6l-9 6l-9 -6z"/><path class="c2" d="M490 97l9 6l-9 6l-9 -6z"/><path class="c3" d="M526 97l9 6l-9 6l-9 -6z"/><path class="c3" d="M674 97l9 6l-9 6l-9 -6z"/><path class="c4" d="M710 97l9 6l-9 6l-9 -6z"/><path class="c1" d="M747 96l9 6l-9 6l-9 -6z"/><path class="c2" d="M784 95l9 6l-9 6l-9 -6z"/><path class="c3" d="M820 94l9 6l-9 6l-9 -6z"/><path class="c4" d="M857 92l9 6l-9 6l-9 -6z"/><path class="c1" d="M894 89l9 6l-9 6l-9 -6z"/><path class="c2" d="M931 84l9 6l-9 6l-9 -6z"/><path class="c3" d="M968 79l9 6l-9 6l-9 -6z"/><path class="c4" d="M1004 72l9 6l-9 6l-9 -6z"/><path class="c1" d="M1041 63l9 6l-9 6l-9 -6z"/><path class="c2" d="M1078 52l9 6l-9 6l-9 -6z"/><path class="c2" d="M600 46c10 12 15 19 15 28a15 15 0 0 1-30 0c0-9 5-16 15-28z"/><circle class="c4" cx="600" cy="76" r="7"/><path class="c3" d="M560 92c-14-22-34-20-44-6c14-4 22 0 26 8zM640 92c14-22 34-20 44-6c-14-4-22 0-26 8z"/></svg>
+  <button class="led" id="led" type="button" aria-label="Pause or resume the LED sign" aria-pressed="false"><canvas aria-hidden="true"></canvas></button>
+  <div class="front">
+    <p class="pillar" lang="zh-Hant"><span>額度用盡自會還</span></p>
+    <div class="hall">
+      <div class="plaque"><h1>Five-Hour Temple</h1><p lang="zh-Hant">五小時宮</p></div>
+      <svg class="scene" id="scene" viewBox="0 0 480 336" role="img" aria-label="An altar with a tube of fortune sticks, fruit and a green bag of snacks, with a pair of moon blocks in front">
+<g class="candle"><rect x="86" y="140" width="16" height="56" rx="2"/><path class="flame" d="M94 112c8 10 10 15 10 20a10 10 0 0 1-20 0c0-5 2-10 10-20z"/><rect x="378" y="140" width="16" height="56" rx="2"/><path class="flame" d="M386 112c8 10 10 15 10 20a10 10 0 0 1-20 0c0-5 2-10 10-20z"/></g>
+<g class="fruit"><circle cx="136" cy="182" r="14"/><circle cx="164" cy="182" r="14"/><circle cx="150" cy="160" r="14"/><path d="M150 147l7-6M136 169l5-4M164 169l5-4"/></g>
+<g class="snack"><path class="bag" d="M308 136l5 5l5-5l5 5l5-5l5 5l5-5l5 5l5-5v60h-40z"/><circle cx="328" cy="166" r="14"/><text x="328" y="172">乖</text></g>
+<g class="tubeg" id="tube"><g class="sticks"><rect x="214" y="66" width="6" height="90" rx="2"/><rect class="tip" x="214" y="66" width="6" height="11" rx="2"/><rect x="222" y="52" width="6" height="90" rx="2"/><rect class="tip" x="222" y="52" width="6" height="11" rx="2"/><rect x="230" y="70" width="6" height="90" rx="2"/><rect class="tip" x="230" y="70" width="6" height="11" rx="2"/><rect x="246" y="48" width="6" height="90" rx="2"/><rect class="tip" x="246" y="48" width="6" height="11" rx="2"/><rect x="254" y="62" width="6" height="90" rx="2"/><rect class="tip" x="254" y="62" width="6" height="11" rx="2"/><rect x="262" y="56" width="6" height="90" rx="2"/><rect class="tip" x="262" y="56" width="6" height="11" rx="2"/></g><g class="chosen"><rect x="237" y="54" width="8" height="96" rx="2"/><rect class="tip" x="237" y="54" width="8" height="13" rx="2"/></g><path class="tb" d="M202 108h76l-5 88h-66z"/><path class="tr" d="M200 104h80v9h-80zM205 186h70v10h-70z"/><path class="td" d="M240 122l24 27l-24 27l-24-27z"/><text x="240" y="158">籤</text></g>
+<path class="tabletop" d="M52 196h376v13H52z"/><path class="cloth" d="M66 209h348v48H66z"/><path class="fringe" d="M66 257q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0z"/><path class="embro" d="M100 233q20-18 40 0t40 0t40 0t40 0t40 0t40 0t40 0"/>
+<ellipse class="mat" cx="240" cy="306" rx="150" ry="24"/><g class="blk b1" transform="translate(190 306)"><g class="toss"><g class="flat"><path class="bf" d="M-40 6C-34-26 34-26 40 6C20-5-20-5-40 6Z"/><path class="bl" d="M-29-3C-20-18 20-18 29-3"/></g><g class="round"><path class="br" d="M-40 6C-34-28 34-28 40 6C20-3-20-3-40 6Z"/><path class="bh" d="M-24-9C-14-18 8-19 18-14"/></g></g></g><g class="blk b2" transform="translate(290 306)"><g class="toss"><g class="flat"><path class="bf" d="M-40 6C-34-26 34-26 40 6C20-5-20-5-40 6Z"/><path class="bl" d="M-29-3C-20-18 20-18 29-3"/></g><g class="round"><path class="br" d="M-40 6C-34-28 34-28 40 6C20-3-20-3-40 6Z"/><path class="bh" d="M-24-9C-14-18 8-19 18-14"/></g></g></g></svg>
+      <p class="say" id="say" aria-live="polite">Hold your prompt in mind and shake the tube.</p>
+      <button class="btn" id="drawBtn" type="button">Shake</button>
+    </div>
+    <p class="pillar" lang="zh-Hant"><span>上文過長終須斷</span></p>
   </div>
-  <div class="plaque">
-    <h1 class="en">Five-Hour Temple</h1>
-    <div class="sub">五小時宮 · RATE LIMIT ORACLE</div>
-  </div>
-  <p class="creed">Ordinary people pray for money and marriage.<br>Engineers pray for quota.</p>
+  <p class="gloss">On the pillars: <q>Contexts grown too long must be cut</q> and <q>Quotas used up will return</q>.</p>
 </header>
 
-  <section class="altar" id="altar">
-    <div class="tube-wrap" id="tubeWrap" aria-hidden="true">
-      <div class="sticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <i class="chosen"></i>
-      <div class="tube"><span>籤筒</span></div>
-    </div>
-    <button id="drawBtn">SHAKE</button>
+<main>
+<section class="incense" id="incense">
+  <div class="words">
+    <h2>Light one stick, wait five hours</h2>
+    <p>The five-hour window starts with your first message. Light a stick then; when it burns out, your allowance is back. Leave this page open and the tab title counts down for you.</p>
+    <button class="btn" id="lightBtn" type="button">I just sent my first message</button>
+    <form id="resetForm">
+      <label for="resetAt">Already blocked? The message says it resets at:</label>
+      <span class="row"><input type="time" id="resetAt" required><button class="btn ghost" type="submit">Light it for this time</button></span>
+    </form>
+    <p class="small">The time stays in your own browser.</p>
+  </div>
+  <div class="burner" id="burner">
+    <svg viewBox="0 0 260 300" aria-hidden="true"><g class="smoke"><path d="M130 0c-14-16 12-26 0-44s10-24 2-40"/><path d="M130 0c12-14-10-28 2-42s-12-22-2-36"/></g><g class="stick"><rect class="joss" id="joss" x="127" y="30" width="6" height="150"/><circle class="ember" id="ember" cx="130" cy="30" r="5"/><rect class="foot" x="129" y="180" width="2" height="30"/></g><path class="pot" d="M50 204h160v14c0 38-26 56-80 56s-80-18-80-56z"/><path class="rim" d="M42 196h176v13H42z"/><path class="ear" d="M50 214c-26-4-28-34-8-36M210 214c26-4 28-34 8-36"/><path class="leg" d="M78 262l-10 30h20l8-24zM182 262l10 30h-20l-8-24z"/><text x="130" y="248">香爐</text></svg>
+    <p class="clock"><strong id="clock">0:00:00</strong><span id="clockNote">Not lit</span></p>
+    <button class="textbtn" id="snuffBtn" type="button" hidden>Put it out</button>
+  </div>
+</section>
 
-    <article class="slip" id="slip" aria-live="polite">
-      <div class="slip-top">
-        <div class="slip-main">
-          <div class="num" id="slipNum"></div>
-          <div class="string" id="slipString"></div>
-        </div>
-        <div class="luck" id="slipLuck"></div>
-      </div>
-      <div class="verdict">
-        <span class="label">THE READING</span>
-        <span id="slipVerdict"></span>
-      </div>
-      <div class="omikuji">
-        <div><b>What you seek</b><span id="omWish"></span></div>
-        <div><b>The traveller</b><span id="omWait"></span></div>
-        <div><b>Lost item</b><span id="omLost"></span></div>
-      </div>
-      <p class="tie">Draw a bad one and you may ask again with the moon blocks.<br>The deity will reconsider. Your quota will not.</p>
-    </article>
+<section class="cabinet" id="cabinet">
+  <div class="cab-head">
+    <div><h2>The fortune cabinet</h2><p>Twenty-four fortunes, each with a plain explanation. If you are blocked right now, paste the message and go straight to its drawer.</p></div>
+    <p class="got">Drawn <b id="got">0</b> / 24</p>
+  </div>
+  <input type="search" id="find" placeholder="Paste the error you are seeing" aria-label="Search the fortunes" autocomplete="off" spellcheck="false">
+  <ol class="drawers" id="drawers">
+<li class="drawer" id="q1" data-n="1" data-tier="good" data-k="approaching"><details>
+<summary><b>1</b><code>Approaching usage limit</code><i>Fair blessing</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 1</h3><strong>Fair blessing</strong></header>
+<p class="poem"><span>A small red line has come to call;</span><span>it brings a warning, that is all.</span><span>Commit your work without delay:</span><span>the gate will close later today.</span></p>
+<code class="msg">Approaching usage limit</code>
+<dl><div><dt>What you seek</dt><dd>Granted, if you act now</dd></div><div><dt>The traveller</dt><dd>Arrives in five hours</dd></div><div><dt>Lost item</dt><dd>Not lost yet. Save it.</dd></div></dl>
+<p class="plain"><b>In plain words</b>You are close to a limit but not blocked yet. Save and commit before you start anything big.</p>
+<p class="src">Source: <a href="https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages" target="_blank" rel="noopener">Claude Help Center</a></p></article></details></li>
+<li class="drawer" id="q2" data-n="2" data-tier="mid" data-k="you&#x27;ve used|% of your"><details>
+<summary><b>2</b><code>You&#x27;ve used 85% of your session limit · resets 3:45pm</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 2</h3><strong>Middling</strong></header>
+<p class="poem"><span>Eighty-five parts in a hundred are gone;</span><span>fifteen remain for you to lean on.</span><span>Rename a variable, tidy a test,</span><span>and let the big refactor rest.</span></p>
+<code class="msg">You&#x27;ve used 85% of your session limit · resets 3:45pm</code>
+<dl><div><dt>What you seek</dt><dd>Small things only</dd></div><div><dt>The traveller</dt><dd>A quarter to four</dd></div><div><dt>Lost item</dt><dd>Eighty-five percent of it</dd></div></dl>
+<p class="plain"><b>In plain words</b>You have used 85% of the five-hour allowance. Run /usage to see what is left and when it resets.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#youve-hit-your-session-limit" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q3" data-n="3" data-tier="bad" data-k="session limit|5-hour limit|hour limit"><details>
+<summary><b>3</b><code>You&#x27;ve hit your session limit · resets 3:45pm</code><i>Misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 3</h3><strong>Misfortune</strong></header>
+<p class="poem"><span>The sentence was brilliant, the string gave way;</span><span>come back at a quarter to four today.</span><span>Get up from the chair, go drink, go eat:</span><span>the tokens are resting, so rest your feet.</span></p>
+<code class="msg">You&#x27;ve hit your session limit · resets 3:45pm</code>
+<dl><div><dt>What you seek</dt><dd>The hour has not come</dd></div><div><dt>The traveller</dt><dd>Due at a quarter to four</dd></div><div><dt>Lost item</dt><dd>Your train of thought</dd></div></dl>
+<p class="plain"><b>In plain words</b>The five-hour allowance is spent. All models share it, so switching models will not help. Wait for the reset or use usage credits.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#youve-hit-your-session-limit" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q4" data-n="4" data-tier="bad" data-k="weekly limit"><details>
+<summary><b>4</b><code>You&#x27;ve hit your weekly limit · resets Mon 12:00am</code><i>Great misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 4</h3><strong>Great misfortune</strong></header>
+<p class="poem"><span>A week of grain, all gone in a day;</span><span>Monday at midnight is far away.</span><span>The five-hour gate you can wait beside;</span><span>the seven-day gate is seven days wide.</span></p>
+<code class="msg">You&#x27;ve hit your weekly limit · resets Mon 12:00am</code>
+<dl><div><dt>What you seek</dt><dd>Ask again next week</dd></div><div><dt>The traveller</dt><dd>Monday, midnight</dd></div><div><dt>Lost item</dt><dd>This entire week</dd></div></dl>
+<p class="plain"><b>In plain words</b>This is the weekly cap, counted separately from the five-hour one, so waiting five hours will not clear it. It resets at a fixed time each week.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#youve-hit-your-session-limit" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q5" data-n="5" data-tier="mid" data-k="context limit|/compact|context window"><details>
+<summary><b>5</b><code>Context limit reached · /compact or /clear to continue</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 5</h3><strong>Middling</strong></header>
+<p class="poem"><span>The tale grew long, the hall is packed,</span><span>the opening chapters must be hacked.</span><span>Compact, and something you&#x27;ll recall;</span><span>clear, and you never met at all.</span></p>
+<code class="msg">Context limit reached · /compact or /clear to continue</code>
+<dl><div><dt>What you seek</dt><dd>Granted, once you let go</dd></div><div><dt>The traveller</dt><dd>Cannot squeeze in</dd></div><div><dt>Lost item</dt><dd>The first thing you said</dd></div></dl>
+<p class="plain"><b>In plain words</b>This is about conversation length, not your usage. /compact keeps a summary and carries on; /clear starts over.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#prompt-is-too-long" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q6" data-n="6" data-tier="mid" data-k="529|overloaded|at capacity|high load"><details>
+<summary><b>6</b><code>API Error: Repeated 529 Overloaded errors</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 6</h3><strong>Middling</strong></header>
+<p class="poem"><span>Beat not your breast, the fault&#x27;s not thine;</span><span>ten thousand pilgrims stand in line.</span><span>All asked at once, all asked it loud:</span><span>the god can&#x27;t hear you over the crowd.</span></p>
+<code class="msg">API Error: Repeated 529 Overloaded errors</code>
+<dl><div><dt>What you seek</dt><dd>Later, it&#x27;s crowded</dd></div><div><dt>The traveller</dt><dd>Stuck in traffic</dd></div><div><dt>Lost item</dt><dd>You didn&#x27;t lose it</dd></div></dl>
+<p class="plain"><b>In plain words</b>The API is full for everyone. It is not your limit and does not count against your quota. Retry in a few minutes, or pick another model with /model.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#api-error-repeated-529-overloaded-errors" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q7" data-n="7" data-tier="mid" data-k="free messages"><details>
+<summary><b>7</b><code>You are out of free messages until 9 PM</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 7</h3><strong>Middling</strong></header>
+<p class="poem"><span>A guest who pays nothing should not talk long;</span><span>at nine o&#x27;clock you may finish your song.</span><span>The oil for the lamp was a gift, and it&#x27;s spent:</span><span>have dinner, wash dishes, and be content.</span></p>
+<code class="msg">You are out of free messages until 9 PM</code>
+<dl><div><dt>What you seek</dt><dd>Granted this evening</dd></div><div><dt>The traveller</dt><dd>Comes at nine</dd></div><div><dt>Lost item</dt><dd>In the fridge. Go eat.</dd></div></dl>
+<p class="plain"><b>In plain words</b>The free allowance is used up. It comes back at the time in the message.</p>
+<p class="src">Source: Early claude.ai. Oral tradition: no public source found</p></article></details></li>
+<li class="drawer" id="q8" data-n="8" data-tier="bad" data-k="too long|length limit"><details>
+<summary><b>8</b><code>Prompt is too long</code><i>Misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 8</h3><strong>Misfortune</strong></header>
+<p class="poem"><span>You pushed a scroll through the temple door;</span><span>the god fell asleep at paragraph four.</span><span>Strike out three thousand words or so:</span><span>the two that remain are all he need know.</span></p>
+<code class="msg">Prompt is too long</code>
+<dl><div><dt>What you seek</dt><dd>Too long, didn&#x27;t read</dd></div><div><dt>The traveller</dt><dd>Over the baggage limit</dd></div><div><dt>Lost item</dt><dd>The point</dd></div></dl>
+<p class="plain"><b>In plain words</b>The conversation plus attachments is more than the model can read at once. Drop the big files or paste in smaller pieces.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#prompt-is-too-long" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q9" data-n="9" data-tier="good" data-k="temporarily limiting"><details>
+<summary><b>9</b><code>API Error: Server is temporarily limiting requests (not your usage limit)</code><i>Fair blessing</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 9</h3><strong>Fair blessing</strong></header>
+<p class="poem"><span>In brackets the truth is plainly set:</span><span>it isn&#x27;t your limit. It isn&#x27;t you yet.</span><span>Sit in the courtyard, take some tea;</span><span>before it goes cold the road will be free.</span></p>
+<code class="msg">API Error: Server is temporarily limiting requests (not your usage limit)</code>
+<dl><div><dt>What you seek</dt><dd>Granted shortly</dd></div><div><dt>The traveller</dt><dd>Outside, having tea</dd></div><div><dt>Lost item</dt><dd>Your innocence. Found.</dd></div></dl>
+<p class="plain"><b>In plain words</b>A short server-side throttle that has nothing to do with your plan. Wait a moment and try again.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#server-is-temporarily-limiting-requests" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q10" data-n="10" data-tier="bad" data-k="credit balance|billing"><details>
+<summary><b>10</b><code>Credit balance is too low</code><i>Misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 10</h3><strong>Misfortune</strong></header>
+<p class="poem"><span>The oil is out, the lamp is dead,</span><span>your purse holds lint and a bit of thread.</span><span>But you subscribe, and see this still?</span><span>Some env var is running the bill.</span></p>
+<code class="msg">Credit balance is too low</code>
+<dl><div><dt>What you seek</dt><dd>Top up first</dd></div><div><dt>The traveller</dt><dd>The bill collector</dd></div><div><dt>Lost item</dt><dd>In your .zshrc</dd></div></dl>
+<p class="plain"><b>In plain words</b>Your prepaid API credits ran out. If you have a subscription, an ANTHROPIC_API_KEY in your environment is probably routing requests to API billing. Check with /status.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#credit-balance-is-too-low" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q11" data-n="11" data-tier="mid" data-k="capacity constraints"><details>
+<summary><b>11</b><code>Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon.</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 11</h3><strong>Middling</strong></header>
+<p class="poem"><span>&quot;Unexpected,&quot; they say, the same as before;</span><span>the unexpected lives here, it has its own drawer.</span><span>Somebody&#x27;s home, so don&#x27;t you fret:</span><span>your number just hasn&#x27;t been called out yet.</span></p>
+<code class="msg">Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon.</code>
+<dl><div><dt>What you seek</dt><dd>In a few minutes</dd></div><div><dt>The traveller</dt><dd>Has taken a number</dd></div><div><dt>Lost item</dt><dd>The meaning of &quot;unexpected&quot;</dd></div></dl>
+<p class="plain"><b>In plain words</b>Demand is high across all of Claude. It is not your limit, and officially not an outage. Try again in a few minutes.</p>
+<p class="src">Source: <a href="https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages" target="_blank" rel="noopener">Claude Help Center</a></p></article></details></li>
+<li class="drawer" id="q12" data-n="12" data-tier="mid" data-k="will reset at"><details>
+<summary><b>12</b><code>Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 12</h3><strong>Middling</strong></header>
+<p class="poem"><span>It&#x27;s three o&#x27;clock, but in Chile, friend;</span><span>you&#x27;ve watched the wrong clock for hours on end.</span><span>One zone astray and all goes wrong:</span><span>the brackets had told you all along.</span></p>
+<code class="msg">Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)</code>
+<dl><div><dt>What you seek</dt><dd>The hour has not come</dd></div><div><dt>The traveller</dt><dd>Coming. You did the math wrong.</dd></div><div><dt>Lost item</dt><dd>Your timezone</dd></div></dl>
+<p class="plain"><b>In plain words</b>Read the brackets. The reset time is in that timezone, so convert it before you start waiting.</p>
+<p class="src">Source: <a href="https://github.com/anthropics/claude-code/issues/9236" target="_blank" rel="noopener">claude-code issue 9236</a></p></article></details></li>
+<li class="drawer" id="q13" data-n="13" data-tier="mid" data-k="500|internal server"><details>
+<summary><b>13</b><code>API Error: 500 Internal server error</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 13</h3><strong>Middling</strong></header>
+<p class="poem"><span>Five hundred arhats brawl in the hall,</span><span>not one of them listening to others at all.</span><span>The mischief began behind the shrine:</span><span>your prompt was blameless. Your prompt was fine.</span></p>
+<code class="msg">API Error: 500 Internal server error</code>
+<dl><div><dt>What you seek</dt><dd>Beyond mortal power</dd></div><div><dt>The traveller</dt><dd>Being handled internally</dd></div><div><dt>Lost item</dt><dd>Somewhere in the server</dd></div></dl>
+<p class="plain"><b>In plain words</b>The fault is on the server, not in your prompt. Usually temporary. If it keeps happening, check status.claude.com.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#api-error-500-internal-server-error" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q14" data-n="14" data-tier="mid" data-k="logged in|/login|401|oauth|authenticat"><details>
+<summary><b>14</b><code>Not logged in · Please run /login</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 14</h3><strong>Middling</strong></header>
+<p class="poem"><span>You knelt and poured your whole heart out;</span><span>the god asked, &quot;Who&#x27;s this all about?&quot;</span><span>A wish from no one can&#x27;t be filed:</span><span>log in, then ask again, my child.</span></p>
+<code class="msg">Not logged in · Please run /login</code>
+<dl><div><dt>What you seek</dt><dd>State your name first</dd></div><div><dt>The traveller</dt><dd>Stopped by security</dd></div><div><dt>Lost item</dt><dd>Your identity</dd></div></dl>
+<p class="plain"><b>In plain words</b>There is no valid credential for this session. Run /login.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#not-logged-in" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q15" data-n="15" data-tier="mid" data-k="sleep|mid-response|incomplete"><details>
+<summary><b>15</b><code>API Error: Your computer went to sleep mid-response. The response above may be incomplete.</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 15</h3><strong>Middling</strong></header>
+<p class="poem"><span>The god was halfway through his decree</span><span>when your laptop drifted out to sea.</span><span>What was the ending? No one can say:</span><span>you shut the lid, so you will pay.</span></p>
+<code class="msg">API Error: Your computer went to sleep mid-response. The response above may be incomplete.</code>
+<dl><div><dt>What you seek</dt><dd>Half granted</dd></div><div><dt>The traveller</dt><dd>Fell asleep</dd></div><div><dt>Lost item</dt><dd>The second half</dd></div></dl>
+<p class="plain"><b>In plain words</b>Your computer slept while the reply was streaming, so what you see may be cut short. Wake it and ask again.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#the-response-above-may-be-incomplete" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q16" data-n="16" data-tier="mid" data-k="unable to connect|econn|enotfound|connection|proxy"><details>
+<summary><b>16</b><code>Unable to connect to API. Check your internet connection</code><i>Middling</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 16</h3><strong>Middling</strong></header>
+<p class="poem"><span>The stick fell down but made no sound:</span><span>there isn&#x27;t a signal for miles around.</span><span>The god still knows you, have no fear;</span><span>the tunnel will end and the bars reappear.</span></p>
+<code class="msg">Unable to connect to API. Check your internet connection</code>
+<dl><div><dt>What you seek</dt><dd>Get online first</dd></div><div><dt>The traveller</dt><dd>In a tunnel</dd></div><div><dt>Lost item</dt><dd>Your Wi-Fi</dd></div></dl>
+<p class="plain"><b>In plain words</b>The API cannot be reached: network, VPN, firewall or proxy. Try curl -I https://api.anthropic.com first.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#unable-to-connect-to-api" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q17" data-n="17" data-tier="bad" data-k="/upgrade"><details>
+<summary><b>17</b><code>/upgrade to increase your usage limit</code><i>Misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 17</h3><strong>Misfortune</strong></header>
+<p class="poem"><span>Before the verse comes the price display;</span><span>the god holds a hand out, smiling, your way.</span><span>This slot was sold; it&#x27;s an ad, not a sign:</span><span>the faithful may pay on the dotted line.</span></p>
+<code class="msg">/upgrade to increase your usage limit</code>
+<dl><div><dt>What you seek</dt><dd>Granted, for a price</dd></div><div><dt>The traveller</dt><dd>A salesperson</dd></div><div><dt>Lost item</dt><dd>Your wallet</dd></div></dl>
+<p class="plain"><b>In plain words</b>A bigger plan has bigger limits. It is an advertisement, but an accurate one.</p>
+<p class="src">Source: <a href="https://github.com/anthropics/claude-code/issues/76709" target="_blank" rel="noopener">claude-code issue 76709</a></p></article></details></li>
+<li class="drawer" id="q18" data-n="18" data-tier="good" data-k="wrapping up|wrap-up"><details>
+<summary><b>18</b><code>Usage limit reached · wrapping up</code><i>Fair blessing</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 18</h3><strong>Fair blessing</strong></header>
+<p class="poem"><span>The lamp burns low, but the hand writes on,</span><span>tidying up till the light is gone.</span><span>Few gods will finish what they&#x27;ve begun;</span><span>this one clocks out when the loose ends are done.</span></p>
+<code class="msg">Usage limit reached · wrapping up</code>
+<dl><div><dt>What you seek</dt><dd>Just barely</dd></div><div><dt>The traveller</dt><dd>Packing up</dd></div><div><dt>Lost item</dt><dd>Left where you can see it</dd></div></dl>
+<p class="plain"><b>In plain words</b>You hit the five-hour limit mid-task, and Claude gets a small allowance to reach a stopping point. It still counts toward your weekly limit.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/interactive-mode#keep-working-briefly-past-a-usage-limit" target="_blank" rel="noopener">Claude Code docs</a></p></article></details></li>
+<li class="drawer" id="q19" data-n="19" data-tier="bad" data-k="opus weekly limit|opus limit|sonnet limit|fable weekly limit|fable limit"><details>
+<summary><b>19</b><code>Opus weekly limit reached ∙ resets Oct 6, 1pm</code><i>Great misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 19</h3><strong>Great misfortune</strong></header>
+<p class="poem"><span>The great god&#x27;s in retreat till the harvest moon,</span><span>and won&#x27;t lift his head till the sixth, past noon.</span><span>The lesser shrines may serve you well:</span><span>light one for Sonnet and ring the bell.</span></p>
+<code class="msg">Opus weekly limit reached ∙ resets Oct 6, 1pm</code>
+<dl><div><dt>What you seek</dt><dd>Granted at another altar</dd></div><div><dt>The traveller</dt><dd>October the sixth</dd></div><div><dt>Lost item</dt><dd>This entire week</dd></div></dl>
+<p class="plain"><b>In plain words</b>This limit covers a single model family, so this time switching does help. Use /model to pick one outside it.</p>
+<p class="src">Source: <a href="https://github.com/anthropics/claude-code/issues/10333" target="_blank" rel="noopener">claude-code issue 10333 (same line, different date)</a></p></article></details></li>
+<li class="drawer" id="q20" data-n="20" data-tier="bad" data-k="429|rejected|rate limit|rate_limit|too many requests"><details>
+<summary><b>20</b><code>API Error: Request rejected (429)</code><i>Misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 20</h3><strong>Misfortune</strong></header>
+<p class="poem"><span>Door guard number four-two-nine</span><span>turns the crowd back, all in a line.</span><span>You came in thirty copies deep,</span><span>each swearing that he&#x27;s the one to keep.</span></p>
+<code class="msg">API Error: Request rejected (429)</code>
+<dl><div><dt>What you seek</dt><dd>Granted, if you slow down</dd></div><div><dt>The traveller</dt><dd>Thirty of them, at once</dd></div><div><dt>Lost item</dt><dd>Your clones</dd></div></dl>
+<p class="plain"><b>In plain words</b>Too many requests at once for the API, gateway or proxy. Run fewer parallel subagents, and check /status to see which credential you are using.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#request-rejected-429" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q21" data-n="21" data-tier="bad" data-k="spend limit|org&#x27;s monthly usage limit|individual usage limit|org&#x27;s|shared budget|team&#x27;s"><details>
+<summary><b>21</b><code>You&#x27;ve hit your org&#x27;s monthly spend limit</code><i>Misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 21</h3><strong>Misfortune</strong></header>
+<p class="poem"><span>The treasury&#x27;s empty, the ledger is red,</span><span>and nobody&#x27;s saying who got ahead.</span><span>All through the office, eyes on the floor:</span><span>drew this one? Don&#x27;t tell the people next door.</span></p>
+<code class="msg">You&#x27;ve hit your org&#x27;s monthly spend limit</code>
+<dl><div><dt>What you seek</dt><dd>Ask your admin</dd></div><div><dt>The traveller</dt><dd>Someone from finance</dd></div><div><dt>Lost item</dt><dd>The company&#x27;s money</dd></div></dl>
+<p class="plain"><b>In plain words</b>Your whole organization reached its monthly spending cap. An admin has to raise it.</p>
+<p class="src">Source: <a href="https://code.claude.com/docs/en/errors#youve-hit-your-monthly-spend-limit" target="_blank" rel="noopener">Claude Code error reference</a></p></article></details></li>
+<li class="drawer" id="q22" data-n="22" data-tier="good" data-k="long chats"><details>
+<summary><b>22</b><code>Tip: Long chats cause you to reach your usage limits faster.</code><i>Fair blessing</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 22</h3><strong>Fair blessing</strong></header>
+<p class="poem"><span>It told you kindly, it told you before;</span><span>you scrolled right past it and typed some more.</span><span>This is no sentence, only an echo:</span><span>open a new chat and let the old go.</span></p>
+<code class="msg">Tip: Long chats cause you to reach your usage limits faster.</code>
+<dl><div><dt>What you seek</dt><dd>Granted in a new chat</dd></div><div><dt>The traveller</dt><dd>Already at the gate</dd></div><div><dt>Lost item</dt><dd>Your context. Start fresh.</dd></div></dl>
+<p class="plain"><b>In plain words</b>The longer the conversation, the faster it uses your allowance. New topic, new chat.</p>
+<p class="src">Source: Early claude.ai. Oral tradition: no public source found</p></article></details></li>
+<li class="drawer" id="q23" data-n="23" data-tier="bad" data-k="hit your usage limit|hit your limit|usage limit"><details>
+<summary><b>23</b><code>You&#x27;ve hit your usage limit</code><i>Misfortune</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 23</h3><strong>Misfortune</strong></header>
+<p class="poem"><span>Five plain words, and not one more;</span><span>no why, no when, just a shut front door.</span><span>The great truths come without a note:</span><span>the blocked already know what they wrote.</span></p>
+<code class="msg">You&#x27;ve hit your usage limit</code>
+<dl><div><dt>What you seek</dt><dd>Not granted</dd></div><div><dt>The traveller</dt><dd>Does not come</dd></div><div><dt>Lost item</dt><dd>Not found</dd></div></dl>
+<p class="plain"><b>In plain words</b>You are at a limit. Run /usage to see which one and when it comes back.</p>
+<p class="src">Source: <a href="https://github.com/anthropics/claude-code/issues/63700" target="_blank" rel="noopener">claude-code issue 63700</a></p></article></details></li>
+<li class="drawer" id="q24" data-n="24" data-tier="good" data-k=""><details>
+<summary><b>24</b><code>(no message, quota intact)</code><i>Great blessing</i></summary>
+<article class="slip"><header><span>The Five-Hour Temple</span><h3>No. 24</h3><strong>Great blessing</strong></header>
+<p class="poem"><span>No red in the corner, no word on the screen;</span><span>the smoke rises straight and the sky is clean.</span><span>Good hours and quota dry up like dew:</span><span>go now, and build what you came to do.</span></p>
+<code class="msg">(no message, quota intact)</code>
+<dl><div><dt>What you seek</dt><dd>Granted immediately</dd></div><div><dt>The traveller</dt><dd>Comes at once</dd></div><div><dt>Lost item</dt><dd>Nothing</dd></div></dl>
+<p class="plain"><b>In plain words</b>No message is the best message. Go and use it.</p>
+<p class="src">Source: A clean terminal</p></article></details></li>
+  </ol>
+  <p class="none" id="none" role="status" hidden>No such fortune. You may have found a new way to be blocked. <a href="https://github.com/stwater20/five-hour-temple/issues/new" target="_blank" rel="noopener">Report the message and the temple will carve a new stick</a></p>
+</section>
 
-    <p class="hint">Free. No offering required. Shake until satisfied.</p>
-
-    <p class="censer" id="censer">NEXT RESET &nbsp;<strong>--:--:--</strong></p>
-  </section>
-</div>
-
-<main class="reading">
-  <section class="scroll">
-    <h2>All nine fortunes</h2>
-    <p class="lede">Every line below is a message that has genuinely appeared — in the Claude Code terminal, on claude.ai, or in an API response.</p>
-    <ol class="list">
-      <li><b>No. 1 · Moderate blessing</b><code>Approaching usage limit</code><span>The red text appears in the corner. This is a warning, not a punishment.</span></li>
-      <li><b>No. 7 · Middling</b><code>You are out of free messages until 9 PM</code><span>The free tier lives in someone else's house. Nine o'clock is still today.</span></li>
-      <li><b>No. 12 · Middling</b><code>Your limit will reset at 3pm (America/Santiago)</code><span>An afternoon in Chile is not your afternoon. Wrong timezone, wrong life.</span></li>
-      <li><b>No. 19 · Great misfortune</b><code>Opus weekly limit reached ∙ resets Oct 6, 1pm</code><span>Five hours is a small gate. A week is a large one.</span></li>
-      <li><b>No. 23 · Misfortune</b><code>You've hit your usage limit.</code><span>Six words. No reason given, no room to argue.</span></li>
-      <li><b>No. 30 · Misfortune</b><code>API Error: Rate limit reached · 429</code><span>Subscription and API share one sentence, so nobody knows the cause of death.</span></li>
-      <li><b>No. 36 · Moderate blessing</b><code>Tip: Long chats cause you to reach your usage limits faster.</code><span>It warned you already. This is not a punishment, it is an echo.</span></li>
-      <li><b>No. 40 · Misfortune</b><code>/upgrade to increase your usage limit</code><span>This is not a fortune. This is an ad. The deity is holding out a hand.</span></li>
-      <li><b>No. 49 · Great blessing</b><code>(no message — quota intact)</code><span>A clean screen, no red text. Great fortune, and it will not last.</span></li>
-    </ol>
-  </section>
-
-  <section class="faq">
-    <h2>Three questions people keep asking</h2>
-    <dl>
-      <dt>How often does the limit reset?</dt>
-      <dd>Subscriptions run on a rolling five-hour window that starts with your first message. A weekly cap sits on top of it, which is why a reset time occasionally lands several days out. That is the weekly cap, not a bug.</dd>
-      <dt>Why did chatting on the web drain Claude Code?</dt>
-      <dd>claude.ai, Claude Code and Claude Desktop all pull from one account-level allowance. Whichever surface you use, it is the same bucket.</dd>
-      <dt>What can I actually do about it?</dt>
-      <dd>Switch to a lighter model, start a fresh conversation to cut the context, or wait. Developers can move to pay-as-you-go API usage. Shaking the tube does nothing, but it beats staring at the clock.</dd>
-    </dl>
-  </section>
+<section class="faq">
+  <h2>What pilgrims ask</h2>
+  <dl>
+    <div><dt>How often does a Claude usage limit reset?</dt><dd>The five-hour limit starts with your first message and resets in full five hours later. A weekly limit sits on top and resets at a fixed time each week, which is why a reset can land several days away.</dd></div>
+    <div><dt>Why did chatting on the web use up Claude Code?</dt><dd>claude.ai, Claude Code and Claude Desktop share one account allowance, so usage anywhere counts toward the same limit.</dd></div>
+    <div><dt>Does switching models help when I am blocked?</dt><dd>It depends on the message. The session and weekly limits are shared by all models, so switching does nothing. If the message names Opus or Sonnet, use /model to pick one outside that family and carry on.</dd></div>
+    <div><dt>What can I do besides wait?</dt><dd>Turn on usage credits, or use the API with pay-as-you-go billing. Starting a new chat for each new topic makes your allowance last longer. Shaking the tube does nothing, but it beats watching the clock.</dd></div>
+  </dl>
+</section>
 </main>
 
 <footer>
-  <p class="offering">Offered at <a href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a>, filed under <a href="https://sectools.tw/tools" rel="noopener">gloriously useless tools</a>.</p>
-  <p class="fineprint">
-    Legally meaningless, and it will not raise your quota.<br>
-    All fortunes are real error messages. Any resemblance to your afternoon is not a coincidence.
-  </p>
-  <p class="foot-links">
-    <a href="../" hreflang="zh-Hant">中文</a> ·
-    <a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">Source</a> ·
-    <a href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a>
-  </p>
-  <div class="st-support"><a class="st-coffee" href="https://sectools.tw/en/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>Donate</span></a></div>
+  <p>Offered at <a href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a>, filed under <a href="https://sectools.tw/tools" rel="noopener">gloriously useless tools</a>.</p>
+  <p class="small">Not affiliated with Anthropic, legally meaningless, and it will not raise your quota.<br>Plan rules change, so trust the official docs. Explanations checked in December 2026.</p>
+  <p class="links"><a href="../" hreflang="zh-Hant">中文</a><a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">Source</a><a class="st-coffee" href="https://sectools.tw/en/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>Donate</span></a></p>
 </footer>
 
-<script>
-const REPO_SLUG = 'stwater20/five-hour-temple';
+<dialog id="slipBox" aria-label="The fortune cabinet">
+  <div id="slipHere"></div>
+  <div class="acts">
+    <button class="btn" id="againBtn" type="button">Draw again</button>
+    <button class="btn ghost" id="saveBtn" type="button">Save image</button>
+    <button class="btn ghost" id="linkBtn" type="button">Copy link</button>
+    <button class="btn ghost" id="closeBtn" type="button">Close</button>
+  </div>
+</dialog>
 
-const FORTUNES = [
-  { num:"No. 1", luck:"MODERATE BLESSING", tier:"good",
-    text:"Approaching usage limit · /model to use best available model",
-    verdict:"The red text appears at the edge of the screen.<br>This is a warning, and warnings are a kindness. Commit now.",
-    wish:"Granted, if you act now", wait:"Arrives in five hours", lost:"Not lost yet — save it" },
-  { num:"No. 7", luck:"MIDDLING", tier:"mid",
-    text:"You are out of free messages until 9 PM",
-    verdict:"The free tier has always lived in someone else's house.<br>Nine o'clock is still today. Consider this mercy.",
-    wish:"Granted this evening", wait:"Comes at nine", lost:"In the fridge. Go eat." },
-  { num:"No. 12", luck:"MIDDLING", tier:"mid",
-    text:"Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)",
-    verdict:"An afternoon in Chile is not your afternoon.<br>One wrong timezone, one wrong life. This fortune governs confusion.",
-    wish:"The hour has not come", wait:"Arrives — you did the math wrong", lost:"Your timezone" },
-  { num:"No. 19", luck:"GREAT MISFORTUNE", tier:"bad",
-    text:"Opus weekly limit reached ∙ resets Oct 6, 1pm",
-    verdict:"Five hours is a small gate. A week is a large one.<br>This fortune governs a seven-day sentence. Behave, and use Sonnet.",
-    wish:"Revisit in seven days", wait:"October the sixth", lost:"This entire week" },
-  { num:"No. 23", luck:"MISFORTUNE", tier:"bad",
-    text:"You've hit your usage limit.",
-    verdict:"Six words. No reason, no appeal, no room to argue.<br>The greatest truths are short. So are the greatest rejections.",
-    wish:"Not granted", wait:"Does not come", lost:"Not found" },
-  { num:"No. 30", luck:"MISFORTUNE", tier:"bad",
-    text:"API Error: Rate limit reached  ·  429 rate_limit_error",
-    verdict:"Subscription and API share one sentence.<br>Nobody can tell the cause of death. This fortune governs confusion.",
-    wish:"Granted once you investigate", wait:"Came to the wrong gate", lost:"The cause of death" },
-  { num:"No. 36", luck:"MODERATE BLESSING", tier:"good",
-    text:"Tip: Long chats cause you to reach your usage limits faster.",
-    verdict:"It told you this already. You did not listen.<br>This is not a punishment. It is an echo.",
-    wish:"Granted in a new conversation", wait:"Already at the gate", lost:"Your context. Start fresh." },
-  { num:"No. 40", luck:"MISFORTUNE", tier:"bad",
-    text:"/upgrade to increase your usage limit",
-    verdict:"This is not a fortune. This is an advertisement.<br>The deity is holding out a hand, and its meaning is plain.",
-    wish:"Granted, for a price", wait:"A salesperson", lost:"Your wallet" },
-  { num:"No. 49", luck:"GREAT BLESSING", tier:"good",
-    text:"// no message · quota intact",
-    verdict:"A clean screen. No red text anywhere.<br>Great fortune — and it will not last. Spend it now.",
-    wish:"Granted immediately", wait:"Comes at once", lost:"Nothing" }
-];
-
-const LABELS = { again:"SHAKE AGAIN", reset:"NEXT RESET &nbsp;" };
-</script>
 <script src="../app.js"></script>
 </body>
 </html>

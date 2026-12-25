@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>五小時宮 — 抽一張 Claude Rate Limit 籤詩 | SecTools.tw</title>
-<meta name="description" content="搖一支籤，看看今天 Claude 會用哪一句話把你擋在門外。收錄 Claude Code、claude.ai 與 API 真實出現的用量上限訊息，附運勢與所求、行人、失物。">
+<title>五小時宮：Claude 用量上限籤詩，24 句錯誤訊息的白話解籤 | SecTools.tw</title>
+<meta name="description" content="搖籤、擲筊，看今天 Claude 用哪一句話擋你。二十四句 Claude Code、claude.ai 與 API 的用量上限和錯誤訊息，每句附籤詩、白話解釋與該怎麼辦，還有五小時重置計時。">
 <link rel="canonical" href="https://five-hour-temple.sectools.tw/">
 <link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/">
 <link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/en/">
@@ -17,269 +17,393 @@
 <meta property="og:site_name" content="五小時宮">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="五小時宮 — 抽一張 Claude Rate Limit 籤詩">
-<meta property="og:description" content="搖一支籤，看看今天 Claude 會用哪一句話把你擋在門外。">
+<meta property="og:title" content="五小時宮：抽一張 Claude Rate Limit 籤詩">
+<meta property="og:description" content="搖籤、擲筊，看今天 Claude 用哪一句話把你擋在門外。">
 <meta property="og:url" content="https://five-hour-temple.sectools.tw/">
 <meta property="og:image" content="https://five-hour-temple.sectools.tw/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="五小時宮 — 抽一張 Claude Rate Limit 籤詩">
-<meta name="twitter:description" content="搖一支籤，看看今天 Claude 會用哪一句話把你擋在門外。">
+<meta name="twitter:title" content="五小時宮：抽一張 Claude Rate Limit 籤詩">
+<meta name="twitter:description" content="搖籤、擲筊，看今天 Claude 用哪一句話把你擋在門外。">
 <meta name="twitter:image" content="https://five-hour-temple.sectools.tw/og.png">
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23171310'/><g fill='%23D0342C'><path d='M4 8h24v3H4z'/><rect x='6' y='13' width='20' height='2.2'/><rect x='9' y='11' width='3' height='16'/><rect x='20' y='11' width='3' height='16'/></g></svg>">
-<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23C4261D'/><path d='M16 4l11 12-11 12L5 16z' fill='%23F7CCC8'/><path d='M16 9v14M11 13h10M12 19h8' stroke='%238A1420' stroke-width='2.4'/></svg>">
+<meta name="theme-color" content="#0B1917" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#D7E1DA" media="(prefers-color-scheme: light)">
 <script>
 (function(){
   var t;
   try{ t = localStorage.getItem('temple-theme'); }catch(e){}
   if(t !== 'light' && t !== 'dark'){
-    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
   }
   document.documentElement.setAttribute('data-theme', t);
+  document.documentElement.classList.add('js');
 })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://five-hour-temple.sectools.tw/#website",
+   "url": "https://five-hour-temple.sectools.tw/",
+   "name": "五小時宮",
+   "inLanguage": "zh-Hant",
+   "publisher": {
+    "@type": "Organization",
+    "name": "SecTools.tw",
+    "url": "https://sectools.tw/"
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "name": "五小時宮：Rate Limit 籤詩",
+   "url": "https://five-hour-temple.sectools.tw/",
+   "applicationCategory": "EntertainmentApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "需支援 JavaScript 的瀏覽器",
+   "description": "以宮廟籤詩的形式，解釋 Claude 各介面出現過的用量上限與錯誤訊息。",
+   "isPartOf": {
+    "@id": "https://five-hour-temple.sectools.tw/#website"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TWD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
     {
-      "@type":"WebSite",
-      "@id":"https://five-hour-temple.sectools.tw/#website",
-      "url":"https://five-hour-temple.sectools.tw/",
-      "name":"五小時宮",
-      "inLanguage":"zh-Hant",
-      "publisher":{"@type":"Organization","name":"SecTools.tw","url":"https://sectools.tw/"}
+     "@type": "Question",
+     "name": "Claude 的用量上限多久重置一次？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "五小時上限從你送出第一則訊息開始算，五小時後全額恢復。上面還有一層每週上限，在每週固定的時間重置，所以有時會看到重置時間落在好幾天後。"
+     }
     },
     {
-      "@type":"WebApplication",
-      "name":"五小時宮 — Rate Limit 籤詩",
-      "url":"https://five-hour-temple.sectools.tw/",
-      "applicationCategory":"EntertainmentApplication",
-      "operatingSystem":"Any",
-      "browserRequirements":"需支援 JavaScript 的瀏覽器",
-      "description":"以宮籤詩的形式，呈現 Claude 各介面真實出現過的用量上限訊息。",
-      "isPartOf":{"@id":"https://five-hour-temple.sectools.tw/#website"},
-      "offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}
+     "@type": "Question",
+     "name": "為什麼在網頁聊天，Claude Code 也沒額度了？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "claude.ai、Claude Code、Claude Desktop 共用同一份帳號額度，在哪裡用都算在一起。"
+     }
     },
     {
-      "@type":"FAQPage",
-      "mainEntity":[
-        {"@type":"Question","name":"Claude 的用量上限多久重置一次？",
-         "acceptedAnswer":{"@type":"Answer","text":"訂閱方案採五小時的滾動視窗，從你當天第一則訊息開始計算；另外還有一層每週上限，因此有時會看到重置時間落在好幾天之後。"}},
-        {"@type":"Question","name":"為什麼在網頁聊天也會影響 Claude Code 的額度？",
-         "acceptedAnswer":{"@type":"Answer","text":"claude.ai、Claude Code、Claude Desktop 共用同一份帳號額度，任何一邊的用量都會計入同一個上限。"}},
-        {"@type":"Question","name":"被擋住的時候可以怎麼辦？",
-         "acceptedAnswer":{"@type":"Answer","text":"可以切換到較輕量的模型、開新對話縮短上下文，或等待視窗重置。開發者則可改用 API 的用量付費方式。"}}
-      ]
+     "@type": "Question",
+     "name": "被擋住的時候，換模型有用嗎？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "看訊息寫哪一種。session limit 和 weekly limit 是所有模型共用，換了也沒用。訊息點名 Opus 或 Sonnet 時，才能用 /model 換到別的系列繼續。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "除了等，還能做什麼？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以開 usage credits，或改用 API 按量計費。平常換題目就開新對話，額度會燒得慢一點。抽籤沒有用，但比乾等有趣。"
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
-<style>
-/* SecTools.tw support */
-.st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: 100%; padding: 16px 0 0; }
-a.st-coffee {
-  display: inline-flex; align-items: center; justify-content: center;
-  box-sizing: border-box; max-width: 100%; width: fit-content; min-height: 44px;
-  padding: 8px; gap: 6px; border: 0; border-radius: 4px;
-  background: transparent; color: inherit; text-decoration: none; text-transform: none;
-  font: 500 14px/1.4 system-ui, sans-serif; letter-spacing: normal; white-space: nowrap;
-}
-a.st-coffee svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; }
-a.st-coffee span { font: inherit; color: inherit; letter-spacing: inherit; }
-a.st-coffee:hover { background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-a.st-coffee:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-@media print { .st-support, a.st-coffee { display: none; } }
-</style>
 </head>
 <body>
-
-<div class="banner-top" aria-hidden="true">
-  <div class="band"></div>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <span class="tassel"><i></i><i></i></span>
-  <div class="denglong l"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
-  <div class="denglong r"><div class="cord"></div><div class="body"><span class="kanji">籤</span><div class="fringe"></div></div></div>
-</div>
-
 <a class="skip" href="#altar">跳到求籤</a>
 
 <nav class="topbar">
-  <a class="brand" href="https://sectools.tw/tools" rel="noopener">SecTools<span>.tw</span></a>
-  <div class="topbar-right">
-    <button class="theme" id="themeBtn" type="button" aria-label="切換日夜模式" title="切換日夜模式"><span class="night">夜</span><span class="day">日</span></button>
-    <a class="lang" href="en/" hreflang="en">EN</a>
-    <a class="star" id="starBtn" href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener" aria-label="在 GitHub 上給這個專案一顆星">
-      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.4 4.87 5.35.78-3.87 3.78.91 5.32L8 12.5l-4.79 2.5.91-5.32L.25 5.9l5.35-.78z"/></svg>
-      <span>Star</span><b id="starCount">·</b>
-    </a>
+  <a class="brand" href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a>
+  <div class="tools">
+    <button class="chip" id="themeBtn" type="button" aria-label="切換日夜模式" title="切換日夜模式"><span class="night">夜</span><span class="day">日</span></button>
+    <a class="chip" href="en/" hreflang="en">EN</a>
+    <a class="chip star" href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener" aria-label="在 GitHub 上給這個專案一顆星"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25l2.4 4.87 5.35.78-3.87 3.78.91 5.32L8 12.5l-4.79 2.5.91-5.32L.25 5.9l5.35-.78z"/></svg><span>Star</span><b id="starCount"></b></a>
   </div>
 </nav>
 
-<div class="grounds">
-<header class="hero">
-  <div class="temple">
-    <svg class="roof" viewBox="0 0 320 100" role="img" aria-label="燕尾脊廟簷">
-      <!-- 燕尾脊: sags in the middle, tips sweep up -->
-      <path class="tile" d="M6 22 Q160 54 314 22 L314 37 Q160 69 6 37 Z"/>
-      <path class="tile" d="M6 37 L1 8 L21 29 Z"/>
-      <path class="tile" d="M314 37 L319 8 L299 29 Z"/>
-      <!-- 剪黏 -->
-      <rect class="jade" x="126" y="44" width="14" height="5" rx="1"/>
-      <rect class="jade" x="180" y="44" width="14" height="5" rx="1"/>
-      <!-- 中脊寶珠 -->
-      <circle class="gold" cx="160" cy="42" r="7"/>
-      <path class="gold" d="M160 28 l4.5 9 h-9 z"/>
-      <!-- 簷: the eave, low at the centre and lifting at the corners -->
-      <path class="tile-dark" d="M34 52 Q160 88 286 52 L286 66 Q160 102 34 66 Z"/>
-      <path class="eave" d="M40 68 Q160 100 280 68 L280 73 Q160 105 40 73 Z"/>
-      <!-- 瓦當 -->
-      <g class="gold">
-        <circle cx="62" cy="77" r="3.6"/><circle cx="95" cy="84" r="3.6"/>
-        <circle cx="128" cy="88" r="3.6"/><circle cx="160" cy="89" r="3.6"/>
-        <circle cx="192" cy="88" r="3.6"/><circle cx="225" cy="84" r="3.6"/>
-        <circle cx="258" cy="77" r="3.6"/>
-      </g>
-    </svg>
+<header class="temple" id="altar">
+  <svg class="roof" viewBox="0 0 1200 184" aria-hidden="true" focusable="false"><polygon class="r-tile" points="114,63 138,71 163,78 187,84 211,89 236,94 260,98 284,101 308,104 333,106 357,108 381,109 406,110 430,111 454,111 478,112 503,112 527,112 551,112 576,112 600,112 624,112 649,112 673,112 697,112 722,112 746,111 770,111 794,110 819,109 843,108 867,106 892,104 916,101 940,98 964,94 989,89 1013,84 1037,78 1062,71 1086,63 1162,126 1134,132 1106,137 1078,141 1050,146 1022,149 993,152 965,155 937,157 909,159 881,161 853,162 825,163 797,164 769,165 740,165 712,166 684,166 656,166 628,166 600,166 572,166 544,166 516,166 488,166 460,165 431,165 403,164 375,163 347,162 319,161 291,159 263,157 235,155 207,152 178,149 150,146 122,141 94,137 66,132 38,126"/><path class="r-rib" d="M114 63L38 126M138 71L66 132M163 78L94 137M187 84L122 141M211 89L150 146M236 94L178 149M260 98L207 152M284 101L235 155M308 104L263 157M333 106L291 159M357 108L319 161M381 109L347 162M406 110L375 163M430 111L403 164M454 111L431 165M478 112L460 165M503 112L488 166M527 112L516 166M551 112L544 166M576 112L572 166M600 112L600 166M624 112L628 166M649 112L656 166M673 112L684 166M697 112L712 166M722 112L740 165M746 111L769 165M770 111L797 164M794 110L825 163M819 109L853 162M843 108L881 161M867 106L909 159M892 104L937 157M916 101L965 155M940 98L993 152M964 94L1022 149M989 89L1050 146M1013 84L1078 141M1037 78L1106 137M1062 71L1134 132M1086 63L1162 126"/><polygon class="r-eave" points="38,126 66,132 94,137 122,141 150,146 178,149 207,152 235,155 263,157 291,159 319,161 347,162 375,163 403,164 431,165 460,165 488,166 516,166 544,166 572,166 600,166 628,166 656,166 684,166 712,166 740,165 769,165 797,164 825,163 853,162 881,161 909,159 937,157 965,155 993,152 1022,149 1050,146 1078,141 1106,137 1134,132 1162,126 1162,135 1134,141 1106,146 1078,150 1050,155 1022,158 993,161 965,164 937,166 909,168 881,170 853,171 825,172 797,173 769,174 740,174 712,175 684,175 656,175 628,175 600,175 572,175 544,175 516,175 488,175 460,174 431,174 403,173 375,172 347,171 319,170 291,168 263,166 235,164 207,161 178,158 150,155 122,150 94,146 66,141 38,135"/><g class="r-cap"><circle cx="38" cy="131" r="7"/><circle cx="66" cy="137" r="7"/><circle cx="94" cy="142" r="7"/><circle cx="122" cy="146" r="7"/><circle cx="150" cy="151" r="7"/><circle cx="178" cy="154" r="7"/><circle cx="207" cy="157" r="7"/><circle cx="235" cy="160" r="7"/><circle cx="263" cy="162" r="7"/><circle cx="291" cy="164" r="7"/><circle cx="319" cy="166" r="7"/><circle cx="347" cy="167" r="7"/><circle cx="375" cy="168" r="7"/><circle cx="403" cy="169" r="7"/><circle cx="431" cy="170" r="7"/><circle cx="460" cy="170" r="7"/><circle cx="488" cy="171" r="7"/><circle cx="516" cy="171" r="7"/><circle cx="544" cy="171" r="7"/><circle cx="572" cy="171" r="7"/><circle cx="600" cy="171" r="7"/><circle cx="628" cy="171" r="7"/><circle cx="656" cy="171" r="7"/><circle cx="684" cy="171" r="7"/><circle cx="712" cy="171" r="7"/><circle cx="740" cy="170" r="7"/><circle cx="769" cy="170" r="7"/><circle cx="797" cy="169" r="7"/><circle cx="825" cy="168" r="7"/><circle cx="853" cy="167" r="7"/><circle cx="881" cy="166" r="7"/><circle cx="909" cy="164" r="7"/><circle cx="937" cy="162" r="7"/><circle cx="965" cy="160" r="7"/><circle cx="993" cy="157" r="7"/><circle cx="1022" cy="154" r="7"/><circle cx="1050" cy="151" r="7"/><circle cx="1078" cy="146" r="7"/><circle cx="1106" cy="142" r="7"/><circle cx="1134" cy="137" r="7"/><circle cx="1162" cy="131" r="7"/></g><polygon class="r-ridge" points="6,8 26,17 46,26 65,33 85,40 105,47 125,53 145,58 164,63 184,67 204,71 224,74 244,77 263,80 283,82 303,84 323,86 343,87 362,88 382,89 402,90 422,91 442,91 461,91 481,92 501,92 521,92 541,92 560,92 580,92 600,92 620,92 640,92 659,92 679,92 699,92 719,92 739,91 758,91 778,91 798,90 818,89 838,88 857,87 877,86 897,84 917,82 937,80 956,77 976,74 996,71 1016,67 1036,63 1055,58 1075,53 1095,47 1115,40 1135,33 1154,26 1174,17 1194,8 1180,16 1161,27 1141,37 1122,46 1103,54 1083,62 1064,69 1045,75 1025,81 1006,86 987,90 967,94 948,97 929,100 909,103 890,105 871,107 851,109 832,110 813,111 793,112 774,112 755,113 735,113 716,114 697,114 677,114 658,114 639,114 619,114 600,114 581,114 561,114 542,114 523,114 503,114 484,114 465,113 445,113 426,112 407,112 387,111 368,110 349,109 329,107 310,105 291,103 271,100 252,97 233,94 213,90 194,86 175,81 155,75 136,69 117,62 97,54 78,46 59,37 39,27 20,16"/><path class="r-ridge" d="M88 54Q52 52 16 36Q58 74 142 78ZM1112 54Q1148 52 1184 36Q1142 74 1058 78Z"/><path class="c4" d="M122 52l9 6l-9 6l-9 -6z"/><path class="c1" d="M159 63l9 6l-9 6l-9 -6z"/><path class="c2" d="M196 72l9 6l-9 6l-9 -6z"/><path class="c3" d="M232 79l9 6l-9 6l-9 -6z"/><path class="c4" d="M269 84l9 6l-9 6l-9 -6z"/><path class="c1" d="M306 89l9 6l-9 6l-9 -6z"/><path class="c2" d="M343 92l9 6l-9 6l-9 -6z"/><path class="c3" d="M380 94l9 6l-9 6l-9 -6z"/><path class="c4" d="M416 95l9 6l-9 6l-9 -6z"/><path class="c1" d="M453 96l9 6l-9 6l-9 -6z"/><path class="c2" d="M490 97l9 6l-9 6l-9 -6z"/><path class="c3" d="M526 97l9 6l-9 6l-9 -6z"/><path class="c3" d="M674 97l9 6l-9 6l-9 -6z"/><path class="c4" d="M710 97l9 6l-9 6l-9 -6z"/><path class="c1" d="M747 96l9 6l-9 6l-9 -6z"/><path class="c2" d="M784 95l9 6l-9 6l-9 -6z"/><path class="c3" d="M820 94l9 6l-9 6l-9 -6z"/><path class="c4" d="M857 92l9 6l-9 6l-9 -6z"/><path class="c1" d="M894 89l9 6l-9 6l-9 -6z"/><path class="c2" d="M931 84l9 6l-9 6l-9 -6z"/><path class="c3" d="M968 79l9 6l-9 6l-9 -6z"/><path class="c4" d="M1004 72l9 6l-9 6l-9 -6z"/><path class="c1" d="M1041 63l9 6l-9 6l-9 -6z"/><path class="c2" d="M1078 52l9 6l-9 6l-9 -6z"/><path class="c2" d="M600 46c10 12 15 19 15 28a15 15 0 0 1-30 0c0-9 5-16 15-28z"/><circle class="c4" cx="600" cy="76" r="7"/><path class="c3" d="M560 92c-14-22-34-20-44-6c14-4 22 0 26 8zM640 92c14-22 34-20 44-6c-14-4-22 0-26 8z"/></svg>
+  <button class="led" id="led" type="button" aria-label="暫停或繼續跑馬燈" aria-pressed="false"><canvas aria-hidden="true"></canvas></button>
+  <div class="front">
+    <p class="pillar" lang="zh-Hant"><span>額度用盡自會還</span></p>
+    <div class="hall">
+      <div class="plaque"><h1>五小時宮</h1><p lang="en">THE FIVE-HOUR TEMPLE</p></div>
+      <svg class="scene" id="scene" viewBox="0 0 480 336" role="img" aria-label="供桌上放著籤筒、水果和一包綠色乖乖，桌前有一對筊杯">
+<g class="candle"><rect x="86" y="140" width="16" height="56" rx="2"/><path class="flame" d="M94 112c8 10 10 15 10 20a10 10 0 0 1-20 0c0-5 2-10 10-20z"/><rect x="378" y="140" width="16" height="56" rx="2"/><path class="flame" d="M386 112c8 10 10 15 10 20a10 10 0 0 1-20 0c0-5 2-10 10-20z"/></g>
+<g class="fruit"><circle cx="136" cy="182" r="14"/><circle cx="164" cy="182" r="14"/><circle cx="150" cy="160" r="14"/><path d="M150 147l7-6M136 169l5-4M164 169l5-4"/></g>
+<g class="snack"><path class="bag" d="M308 136l5 5l5-5l5 5l5-5l5 5l5-5l5 5l5-5v60h-40z"/><circle cx="328" cy="166" r="14"/><text x="328" y="172">乖</text></g>
+<g class="tubeg" id="tube"><g class="sticks"><rect x="214" y="66" width="6" height="90" rx="2"/><rect class="tip" x="214" y="66" width="6" height="11" rx="2"/><rect x="222" y="52" width="6" height="90" rx="2"/><rect class="tip" x="222" y="52" width="6" height="11" rx="2"/><rect x="230" y="70" width="6" height="90" rx="2"/><rect class="tip" x="230" y="70" width="6" height="11" rx="2"/><rect x="246" y="48" width="6" height="90" rx="2"/><rect class="tip" x="246" y="48" width="6" height="11" rx="2"/><rect x="254" y="62" width="6" height="90" rx="2"/><rect class="tip" x="254" y="62" width="6" height="11" rx="2"/><rect x="262" y="56" width="6" height="90" rx="2"/><rect class="tip" x="262" y="56" width="6" height="11" rx="2"/></g><g class="chosen"><rect x="237" y="54" width="8" height="96" rx="2"/><rect class="tip" x="237" y="54" width="8" height="13" rx="2"/></g><path class="tb" d="M202 108h76l-5 88h-66z"/><path class="tr" d="M200 104h80v9h-80zM205 186h70v10h-70z"/><path class="td" d="M240 122l24 27l-24 27l-24-27z"/><text x="240" y="158">籤</text></g>
+<path class="tabletop" d="M52 196h376v13H52z"/><path class="cloth" d="M66 209h348v48H66z"/><path class="fringe" d="M66 257q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0q7.25 11 14.5 0z"/><path class="embro" d="M100 233q20-18 40 0t40 0t40 0t40 0t40 0t40 0t40 0"/>
+<ellipse class="mat" cx="240" cy="306" rx="150" ry="24"/><g class="blk b1" transform="translate(190 306)"><g class="toss"><g class="flat"><path class="bf" d="M-40 6C-34-26 34-26 40 6C20-5-20-5-40 6Z"/><path class="bl" d="M-29-3C-20-18 20-18 29-3"/></g><g class="round"><path class="br" d="M-40 6C-34-28 34-28 40 6C20-3-20-3-40 6Z"/><path class="bh" d="M-24-9C-14-18 8-19 18-14"/></g></g></g><g class="blk b2" transform="translate(290 306)"><g class="toss"><g class="flat"><path class="bf" d="M-40 6C-34-26 34-26 40 6C20-5-20-5-40 6Z"/><path class="bl" d="M-29-3C-20-18 20-18 29-3"/></g><g class="round"><path class="br" d="M-40 6C-34-28 34-28 40 6C20-3-20-3-40 6Z"/><path class="bh" d="M-24-9C-14-18 8-19 18-14"/></g></g></g></svg>
+      <p class="say" id="say" aria-live="polite">心裡想著你的 prompt，誠心搖一支籤。</p>
+      <button class="btn" id="drawBtn" type="button">求籤</button>
+    </div>
+    <p class="pillar" lang="zh-Hant"><span>上文過長終須斷</span></p>
   </div>
-  <div class="plaque">
-    <h1>五小時宮</h1>
-    <div class="sub">THE FIVE-HOUR TEMPLE</div>
-  </div>
-  <p class="creed">凡人求財求姻緣，工程師求額度。<br>心誠則靈，靈了也不會多給你 token。</p>
+  
 </header>
 
-  <section class="altar" id="altar">
-    <div class="tube-wrap" id="tubeWrap" aria-hidden="true">
-      <div class="sticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <i class="chosen"></i>
-      <div class="tube"><span>籤筒</span></div>
-    </div>
-    <button id="drawBtn">求 籤</button>
+<main>
+<section class="incense" id="incense">
+  <div class="words">
+    <h2>點一炷香，等五小時</h2>
+    <p>五小時視窗從你送出第一則訊息開始算。點一炷香，香燒完，額度就回來了。這頁開著，分頁標題會幫你倒數。</p>
+    <button class="btn" id="lightBtn" type="button">剛送出第一則訊息，點香</button>
+    <form id="resetForm">
+      <label for="resetAt">已經被擋住了？訊息上寫幾點重置：</label>
+      <span class="row"><input type="time" id="resetAt" required><button class="btn ghost" type="submit">照這個時間點香</button></span>
+    </form>
+    <p class="small">時間只存在你自己的瀏覽器裡。</p>
+  </div>
+  <div class="burner" id="burner">
+    <svg viewBox="0 0 260 300" aria-hidden="true"><g class="smoke"><path d="M130 0c-14-16 12-26 0-44s10-24 2-40"/><path d="M130 0c12-14-10-28 2-42s-12-22-2-36"/></g><g class="stick"><rect class="joss" id="joss" x="127" y="30" width="6" height="150"/><circle class="ember" id="ember" cx="130" cy="30" r="5"/><rect class="foot" x="129" y="180" width="2" height="30"/></g><path class="pot" d="M50 204h160v14c0 38-26 56-80 56s-80-18-80-56z"/><path class="rim" d="M42 196h176v13H42z"/><path class="ear" d="M50 214c-26-4-28-34-8-36M210 214c26-4 28-34 8-36"/><path class="leg" d="M78 262l-10 30h20l8-24zM182 262l10 30h-20l-8-24z"/><text x="130" y="248">香爐</text></svg>
+    <p class="clock"><strong id="clock">0:00:00</strong><span id="clockNote">尚未點香</span></p>
+    <button class="textbtn" id="snuffBtn" type="button" hidden>把香熄掉</button>
+  </div>
+</section>
 
-    <article class="slip" id="slip" aria-live="polite">
-      <div class="slip-top">
-        <div class="slip-main">
-          <div class="num" id="slipNum"></div>
-          <div class="string" id="slipString"></div>
-        </div>
-        <div class="luck" id="slipLuck"></div>
-      </div>
-      <div class="verdict">
-        <span class="label">籤 解</span>
-        <span id="slipVerdict"></span>
-      </div>
-      <div class="omikuji">
-        <div><b>所求</b><span id="omWish"></span></div>
-        <div><b>行人</b><span id="omWait"></span></div>
-        <div><b>失物</b><span id="omLost"></span></div>
-      </div>
-      <p class="tie">下籤籤請繫於籤掛，勿帶回家。<br>把它留在這裡，額度重置得比較快（並沒有）。</p>
-    </article>
+<section class="cabinet" id="cabinet">
+  <div class="cab-head">
+    <div><h2>籤詩櫃</h2><p>二十四支籤，每支都附白話解釋。被擋住了就把訊息貼進來，直接找到那一格。</p></div>
+    <p class="got">已求得 <b id="got">0</b> / 24</p>
+  </div>
+  <input type="search" id="find" placeholder="貼上你看到的錯誤訊息" aria-label="搜尋籤詩" autocomplete="off" spellcheck="false">
+  <ol class="drawers" id="drawers">
+<li class="drawer" id="q1" data-n="1" data-tier="good" data-k="approaching"><details>
+<summary><b>一</b><code>Approaching usage limit</code><i>中吉</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第一籤</h3><strong>中吉</strong></header>
+<p class="poem"><span>紅字初從角落生</span><span>尚容數語趁天明</span><span>勸君先把檔存好</span><span>莫待門關始喊停</span></p>
+<code class="msg">Approaching usage limit</code>
+<dl><div><dt>所求</dt><dd>趁現在，可成</dd></div><div><dt>行人</dt><dd>五小時後來</dd></div><div><dt>失物</dt><dd>尚未遺失，快存檔</dd></div></dl>
+<p class="plain"><b>白話</b>快到上限了，但還能用。先存檔、先 commit，再決定要不要繼續。</p>
+<p class="src">出處：<a href="https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages" target="_blank" rel="noopener">Claude 支援中心</a></p></article></details></li>
+<li class="drawer" id="q2" data-n="2" data-tier="mid" data-k="you&#x27;ve used|% of your"><details>
+<summary><b>二</b><code>You&#x27;ve used 85% of your session limit · resets 3:45pm</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第二籤</h3><strong>中平</strong></header>
+<p class="poem"><span>八成五已付東流</span><span>剩下些微莫強求</span><span>大事且留香再點</span><span>此時只合改標頭</span></p>
+<code class="msg">You&#x27;ve used 85% of your session limit · resets 3:45pm</code>
+<dl><div><dt>所求</dt><dd>小事可成</dd></div><div><dt>行人</dt><dd>三點四十五分</dd></div><div><dt>失物</dt><dd>已失八成五</dd></div></dl>
+<p class="plain"><b>白話</b>五小時額度已經用掉 85%。輸入 /usage 可以看還剩多少、幾點重置。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#youve-hit-your-session-limit" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q3" data-n="3" data-tier="bad" data-k="session limit|5-hour limit|hour limit"><details>
+<summary><b>三</b><code>You&#x27;ve hit your session limit · resets 3:45pm</code><i>下籤</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第三籤</h3><strong>下籤</strong></header>
+<p class="poem"><span>話到精彩忽斷弦</span><span>三點四五再續緣</span><span>此時不若離椅去</span><span>水也該喝飯該添</span></p>
+<code class="msg">You&#x27;ve hit your session limit · resets 3:45pm</code>
+<dl><div><dt>所求</dt><dd>時候未到</dd></div><div><dt>行人</dt><dd>三點四十五分到</dd></div><div><dt>失物</dt><dd>剛才的思路</dd></div></dl>
+<p class="plain"><b>白話</b>五小時額度用完了。這個上限所有模型共用，換模型沒有用，只能等重置，或改用 usage credits。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#youve-hit-your-session-limit" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q4" data-n="4" data-tier="bad" data-k="weekly limit"><details>
+<summary><b>四</b><code>You&#x27;ve hit your weekly limit · resets Mon 12:00am</code><i>下下</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第四籤</h3><strong>下下</strong></header>
+<p class="poem"><span>一週糧草一朝空</span><span>星期一前萬事窮</span><span>五時小關猶可待</span><span>七日閉關學老翁</span></p>
+<code class="msg">You&#x27;ve hit your weekly limit · resets Mon 12:00am</code>
+<dl><div><dt>所求</dt><dd>下週再議</dd></div><div><dt>行人</dt><dd>週一子時</dd></div><div><dt>失物</dt><dd>這一整週</dd></div></dl>
+<p class="plain"><b>白話</b>每週上限到了。它和五小時上限分開計算，等五小時也不會恢復。重置時間每週固定。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#youve-hit-your-session-limit" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q5" data-n="5" data-tier="mid" data-k="context limit|/compact|context window"><details>
+<summary><b>五</b><code>Context limit reached · /compact or /clear to continue</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第五籤</h3><strong>中平</strong></header>
+<p class="poem"><span>話說從頭已太長</span><span>前言後語塞滿堂</span><span>一刀壓縮猶記得</span><span>一鍵清空兩相忘</span></p>
+<code class="msg">Context limit reached · /compact or /clear to continue</code>
+<dl><div><dt>所求</dt><dd>斷捨離則成</dd></div><div><dt>行人</dt><dd>人太多，進不來</dd></div><div><dt>失物</dt><dd>最前面那段話</dd></div></dl>
+<p class="plain"><b>白話</b>這是對話長度的上限，不是用量上限。/compact 會留下摘要繼續，/clear 則是全部重來。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#prompt-is-too-long" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q6" data-n="6" data-tier="mid" data-k="529|overloaded|at capacity|high load"><details>
+<summary><b>六</b><code>API Error: Repeated 529 Overloaded errors</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第六籤</h3><strong>中平</strong></header>
+<p class="poem"><span>非君之過莫捶胸</span><span>今日人潮擠滿宮</span><span>香客萬千同一問</span><span>神明兩耳已失聰</span></p>
+<code class="msg">API Error: Repeated 529 Overloaded errors</code>
+<dl><div><dt>所求</dt><dd>人多，稍後</dd></div><div><dt>行人</dt><dd>塞在路上</dd></div><div><dt>失物</dt><dd>不是你弄丟的</dd></div></dl>
+<p class="plain"><b>白話</b>伺服器對所有人都滿載，不是你的用量上限，也不扣額度。過幾分鐘再試，或用 /model 換別的模型。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#api-error-repeated-529-overloaded-errors" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q7" data-n="7" data-tier="mid" data-k="free messages"><details>
+<summary><b>七</b><code>You are out of free messages until 9 PM</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第七籤</h3><strong>中平</strong></header>
+<p class="poem"><span>借宿人家話莫多</span><span>九點方能再唱歌</span><span>免費香油終有盡</span><span>且先吃飯洗碗鍋</span></p>
+<code class="msg">You are out of free messages until 9 PM</code>
+<dl><div><dt>所求</dt><dd>晚間可成</dd></div><div><dt>行人</dt><dd>九時來</dd></div><div><dt>失物</dt><dd>在冰箱，先去吃飯</dd></div></dl>
+<p class="plain"><b>白話</b>免費方案的額度用完了，到了訊息上的時間就會恢復。</p>
+<p class="src">出處：早期 claude.ai，口耳相傳，查無公開出處</p></article></details></li>
+<li class="drawer" id="q8" data-n="8" data-tier="bad" data-k="too long|length limit"><details>
+<summary><b>八</b><code>Prompt is too long</code><i>下籤</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第八籤</h3><strong>下籤</strong></header>
+<p class="poem"><span>一卷長文塞廟門</span><span>神明未讀已頭昏</span><span>與君刪去三千字</span><span>剩下兩行是本尊</span></p>
+<code class="msg">Prompt is too long</code>
+<dl><div><dt>所求</dt><dd>太長，沒看</dd></div><div><dt>行人</dt><dd>行李過重</dd></div><div><dt>失物</dt><dd>重點</dd></div></dl>
+<p class="plain"><b>白話</b>對話加上附件，超過模型一次能讀的長度。拿掉大檔案，或分批貼。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#prompt-is-too-long" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q9" data-n="9" data-tier="good" data-k="temporarily limiting"><details>
+<summary><b>九</b><code>API Error: Server is temporarily limiting requests (not your usage limit)</code><i>中吉</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第九籤</h3><strong>中吉</strong></header>
+<p class="poem"><span>括號之中見真情</span><span>明言不是你罪名</span><span>且坐廟埕茶一盞</span><span>茶涼之後路自平</span></p>
+<code class="msg">API Error: Server is temporarily limiting requests (not your usage limit)</code>
+<dl><div><dt>所求</dt><dd>稍待即成</dd></div><div><dt>行人</dt><dd>在門外喝茶</dd></div><div><dt>失物</dt><dd>你的清白，已尋回</dd></div></dl>
+<p class="plain"><b>白話</b>伺服器短暫限流，和你的方案額度無關。稍等一下再試就好。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#server-is-temporarily-limiting-requests" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q10" data-n="10" data-tier="bad" data-k="credit balance|billing"><details>
+<summary><b>十</b><code>Credit balance is too low</code><i>下籤</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十籤</h3><strong>下籤</strong></header>
+<p class="poem"><span>香油錢盡燭無光</span><span>神前徘徊摸空囊</span><span>若是訂閱仍見此</span><span>環境變數裡頭藏</span></p>
+<code class="msg">Credit balance is too low</code>
+<dl><div><dt>所求</dt><dd>先儲值</dd></div><div><dt>行人</dt><dd>來收帳的</dd></div><div><dt>失物</dt><dd>在 .zshrc 裡</dd></div></dl>
+<p class="plain"><b>白話</b>API 的預付點數用完了。如果你明明有訂閱，多半是環境裡有一把 ANTHROPIC_API_KEY 讓請求改走 API 計費，用 /status 檢查。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#credit-balance-is-too-low" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q11" data-n="11" data-tier="mid" data-k="capacity constraints"><details>
+<summary><b>十一</b><code>Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon.</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十一籤</h3><strong>中平</strong></header>
+<p class="poem"><span>日日言說出意外</span><span>意外已成家常菜</span><span>門內並非無人應</span><span>只是號碼牌還在</span></p>
+<code class="msg">Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon.</code>
+<dl><div><dt>所求</dt><dd>過幾分鐘</dd></div><div><dt>行人</dt><dd>領了號碼牌</dd></div><div><dt>失物</dt><dd>「意外」二字的本意</dd></div></dl>
+<p class="plain"><b>白話</b>全站需求太高，不是你的用量上限，官方也說這不算故障。過幾分鐘再試。</p>
+<p class="src">出處：<a href="https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages" target="_blank" rel="noopener">Claude 支援中心</a></p></article></details></li>
+<li class="drawer" id="q12" data-n="12" data-tier="mid" data-k="will reset at"><details>
+<summary><b>十二</b><code>Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十二籤</h3><strong>中平</strong></header>
+<p class="poem"><span>三點原來在智利</span><span>隔海望鐘空嘆氣</span><span>時區一錯步步錯</span><span>此籤專治沒注意</span></p>
+<code class="msg">Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)</code>
+<dl><div><dt>所求</dt><dd>時候未到</dd></div><div><dt>行人</dt><dd>會來，但你算錯了</dd></div><div><dt>失物</dt><dd>你的時區</dd></div></dl>
+<p class="plain"><b>白話</b>看括號。重置時間用的是括號裡那個時區，先換算成你的時間再等。</p>
+<p class="src">出處：<a href="https://github.com/anthropics/claude-code/issues/9236" target="_blank" rel="noopener">claude-code issue 9236</a></p></article></details></li>
+<li class="drawer" id="q13" data-n="13" data-tier="mid" data-k="500|internal server"><details>
+<summary><b>十三</b><code>API Error: 500 Internal server error</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十三籤</h3><strong>中平</strong></header>
+<p class="poem"><span>五百羅漢殿中亂</span><span>各說各話無人管</span><span>此禍起自神桌內</span><span>凡人稍坐看它轉</span></p>
+<code class="msg">API Error: 500 Internal server error</code>
+<dl><div><dt>所求</dt><dd>非人力可及</dd></div><div><dt>行人</dt><dd>內部處理中</dd></div><div><dt>失物</dt><dd>在伺服器裡</dd></div></dl>
+<p class="plain"><b>白話</b>伺服器那邊出錯，不是你的 prompt。通常是暫時的，一直發生就去看 status.claude.com。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#api-error-500-internal-server-error" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q14" data-n="14" data-tier="mid" data-k="logged in|/login|401|oauth|authenticat"><details>
+<summary><b>十四</b><code>Not logged in · Please run /login</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十四籤</h3><strong>中平</strong></header>
+<p class="poem"><span>滿腹心事跪案前</span><span>神說未曾結過緣</span><span>未曾登入先許願</span><span>願在門外繞成圈</span></p>
+<code class="msg">Not logged in · Please run /login</code>
+<dl><div><dt>所求</dt><dd>先報上名來</dd></div><div><dt>行人</dt><dd>被警衛攔下</dd></div><div><dt>失物</dt><dd>你的身分</dd></div></dl>
+<p class="plain"><b>白話</b>沒有可用的登入憑證。輸入 /login 就好。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#not-logged-in" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q15" data-n="15" data-tier="mid" data-k="sleep|mid-response|incomplete"><details>
+<summary><b>十五</b><code>API Error: Your computer went to sleep mid-response. The response above may be incomplete.</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十五籤</h3><strong>中平</strong></header>
+<p class="poem"><span>神明開示到中場</span><span>你的電腦先上床</span><span>後半天機誰聽見</span><span>闔蓋之人自己扛</span></p>
+<code class="msg">API Error: Your computer went to sleep mid-response. The response above may be incomplete.</code>
+<dl><div><dt>所求</dt><dd>成了一半</dd></div><div><dt>行人</dt><dd>睡著了</dd></div><div><dt>失物</dt><dd>後半段</dd></div></dl>
+<p class="plain"><b>白話</b>回應傳到一半，你的電腦睡著了，上面的內容可能不完整。喚醒後再問一次。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#the-response-above-may-be-incomplete" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q16" data-n="16" data-tier="mid" data-k="unable to connect|econn|enotfound|connection|proxy"><details>
+<summary><b>十六</b><code>Unable to connect to API. Check your internet connection</code><i>中平</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十六籤</h3><strong>中平</strong></header>
+<p class="poem"><span>籤未落地訊先失</span><span>不是神明不認識</span><span>低頭先看線與網</span><span>高鐵隧道常如此</span></p>
+<code class="msg">Unable to connect to API. Check your internet connection</code>
+<dl><div><dt>所求</dt><dd>先連上線</dd></div><div><dt>行人</dt><dd>在隧道裡</dd></div><div><dt>失物</dt><dd>你的 Wi-Fi</dd></div></dl>
+<p class="plain"><b>白話</b>連不上 API，問題在網路、VPN、防火牆或代理。先試 curl -I https://api.anthropic.com。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#unable-to-connect-to-api" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q17" data-n="17" data-tier="bad" data-k="/upgrade"><details>
+<summary><b>十七</b><code>/upgrade to increase your usage limit</code><i>下籤</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十七籤</h3><strong>下籤</strong></header>
+<p class="poem"><span>詩未成篇價目牌</span><span>神明伸手笑顏來</span><span>此籤本是廣告位</span><span>香油一刷百關開</span></p>
+<code class="msg">/upgrade to increase your usage limit</code>
+<dl><div><dt>所求</dt><dd>花錢可成</dd></div><div><dt>行人</dt><dd>業務來</dd></div><div><dt>失物</dt><dd>你的錢包</dd></div></dl>
+<p class="plain"><b>白話</b>升級方案可以提高上限。這句是業配，但它說的是真的。</p>
+<p class="src">出處：<a href="https://github.com/anthropics/claude-code/issues/76709" target="_blank" rel="noopener">claude-code issue 76709</a></p></article></details></li>
+<li class="drawer" id="q18" data-n="18" data-tier="good" data-k="wrapping up|wrap-up"><details>
+<summary><b>十八</b><code>Usage limit reached · wrapping up</code><i>中吉</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十八籤</h3><strong>中吉</strong></header>
+<p class="poem"><span>燈將熄處手未停</span><span>替你收尾到天明</span><span>善始善終真難得</span><span>此神尚有職業情</span></p>
+<code class="msg">Usage limit reached · wrapping up</code>
+<dl><div><dt>所求</dt><dd>剛好收尾</dd></div><div><dt>行人</dt><dd>正在收東西</dd></div><div><dt>失物</dt><dd>放在看得到的地方</dd></div></dl>
+<p class="plain"><b>白話</b>五小時上限到了，但 Claude 會用一小段收尾額度，把手上的事做到能停的地方。這段仍計入每週上限。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/interactive-mode#keep-working-briefly-past-a-usage-limit" target="_blank" rel="noopener">Claude Code 官方文件</a></p></article></details></li>
+<li class="drawer" id="q19" data-n="19" data-tier="bad" data-k="opus weekly limit|opus limit|sonnet limit|fable weekly limit|fable limit"><details>
+<summary><b>十九</b><code>Opus weekly limit reached ∙ resets Oct 6, 1pm</code><i>下下</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第十九籤</h3><strong>下下</strong></header>
+<p class="poem"><span>大神閉關過中秋</span><span>月圓之日始抬頭</span><span>小神未必不靈驗</span><span>且拜<em>Sonnet</em>解君愁</span></p>
+<code class="msg">Opus weekly limit reached ∙ resets Oct 6, 1pm</code>
+<dl><div><dt>所求</dt><dd>換尊神拜則成</dd></div><div><dt>行人</dt><dd>十月六日，中秋</dd></div><div><dt>失物</dt><dd>這一整週</dd></div></dl>
+<p class="plain"><b>白話</b>這是單一模型的上限，所以換模型有用：用 /model 切到別的系列就能繼續。</p>
+<p class="src">出處：<a href="https://github.com/anthropics/claude-code/issues/10333" target="_blank" rel="noopener">claude-code issue 10333（同一句，日期不同）</a></p></article></details></li>
+<li class="drawer" id="q20" data-n="20" data-tier="bad" data-k="429|rejected|rate limit|rate_limit|too many requests"><details>
+<summary><b>二十</b><code>API Error: Request rejected (429)</code><i>下籤</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第二十籤</h3><strong>下籤</strong></header>
+<p class="poem"><span>四二九號站門神</span><span>專擋一時太多人</span><span>你開分身三十個</span><span>個個都說是本尊</span></p>
+<code class="msg">API Error: Request rejected (429)</code>
+<dl><div><dt>所求</dt><dd>慢慢來可成</dd></div><div><dt>行人</dt><dd>三十個一起來</dd></div><div><dt>失物</dt><dd>你的分身</dd></div></dl>
+<p class="plain"><b>白話</b>請求太密，被 API、閘道或代理擋下。少開幾個平行 subagent，再用 /status 看自己走的是哪把憑證。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#request-rejected-429" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q21" data-n="21" data-tier="bad" data-k="spend limit|org&#x27;s monthly usage limit|individual usage limit|org&#x27;s|shared budget|team&#x27;s"><details>
+<summary><b>二十一</b><code>You&#x27;ve hit your org&#x27;s monthly spend limit</code><i>下籤</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第二十一籤</h3><strong>下籤</strong></header>
+<p class="poem"><span>公庫已空帳未平</span><span>始作俑者不具名</span><span>滿堂低頭看自己</span><span>此籤抽中莫出聲</span></p>
+<code class="msg">You&#x27;ve hit your org&#x27;s monthly spend limit</code>
+<dl><div><dt>所求</dt><dd>去問管理員</dd></div><div><dt>行人</dt><dd>財務來</dd></div><div><dt>失物</dt><dd>公司的錢</dd></div></dl>
+<p class="plain"><b>白話</b>整個組織這個月的花費上限到了，要請管理員調高。</p>
+<p class="src">出處：<a href="https://code.claude.com/docs/en/errors#youve-hit-your-monthly-spend-limit" target="_blank" rel="noopener">Claude Code 官方錯誤文件</a></p></article></details></li>
+<li class="drawer" id="q22" data-n="22" data-tier="good" data-k="long chats"><details>
+<summary><b>二十二</b><code>Tip: Long chats cause you to reach your usage limits faster.</code><i>中吉</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第二十二籤</h3><strong>中吉</strong></header>
+<p class="poem"><span>苦口婆心早有言</span><span>是你滑過未曾看</span><span>此籤非罰乃回響</span><span>開個新題天地寬</span></p>
+<code class="msg">Tip: Long chats cause you to reach your usage limits faster.</code>
+<dl><div><dt>所求</dt><dd>換個對話則成</dd></div><div><dt>行人</dt><dd>早已在門口</dd></div><div><dt>失物</dt><dd>上下文，開新的吧</dd></div></dl>
+<p class="plain"><b>白話</b>對話越長，額度用得越快。換題目就開新對話。</p>
+<p class="src">出處：早期 claude.ai，口耳相傳，查無公開出處</p></article></details></li>
+<li class="drawer" id="q23" data-n="23" data-tier="bad" data-k="hit your usage limit|hit your limit|usage limit"><details>
+<summary><b>二十三</b><code>You&#x27;ve hit your usage limit</code><i>下籤</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第二十三籤</h3><strong>下籤</strong></header>
+<p class="poem"><span>寥寥數語語氣平</span><span>不說緣由不留情</span><span>大道從來無註解</span><span>被擋之人自己明</span></p>
+<code class="msg">You&#x27;ve hit your usage limit</code>
+<dl><div><dt>所求</dt><dd>不成</dd></div><div><dt>行人</dt><dd>不來</dd></div><div><dt>失物</dt><dd>尋不著</dd></div></dl>
+<p class="plain"><b>白話</b>就是到上限了。是哪一種、幾點恢復，輸入 /usage 看。</p>
+<p class="src">出處：<a href="https://github.com/anthropics/claude-code/issues/63700" target="_blank" rel="noopener">claude-code issue 63700</a></p></article></details></li>
+<li class="drawer" id="q24" data-n="24" data-tier="good" data-k=""><details>
+<summary><b>二十四</b><code>（無訊息，額度尚存）</code><i>上上</i></summary>
+<article class="slip"><header><span>五小時宮</span><h3>第二十四籤</h3><strong>上上</strong></header>
+<p class="poem"><span>一片清明不見紅</span><span>香煙直上碧霄中</span><span>良辰額度皆如露</span><span>即刻開工莫放空</span></p>
+<code class="msg">（無訊息，額度尚存）</code>
+<dl><div><dt>所求</dt><dd>即刻可成</dd></div><div><dt>行人</dt><dd>立刻來</dd></div><div><dt>失物</dt><dd>無</dd></div></dl>
+<p class="plain"><b>白話</b>沒有訊息，就是最好的消息。去用吧。</p>
+<p class="src">出處：終端機一片清淨</p></article></details></li>
+  </ol>
+  <p class="none" id="none" role="status" hidden>查無此籤，可能是新的死法。 <a href="https://github.com/stwater20/five-hour-temple/issues/new" target="_blank" rel="noopener">回報這句訊息，讓本宮刻一支新籤</a></p>
+</section>
 
-    <p class="hint">免費，不用投錢，抽到滿意為止。</p>
-
-    <p class="censer" id="censer">距 離 重 置 &nbsp;<strong>--:--:--</strong></p>
-  </section>
-</div>
-
-<main class="reading">
-  <section class="scroll">
-    <h2>全宮籤詩一覽</h2>
-    <p class="lede">以下每一句都是真實出現過的訊息，分別來自 Claude Code 終端機、claude.ai 網頁與 API 回應。</p>
-    <ol class="list">
-      <li><b>第一籤 · 中吉籤</b><code>Approaching usage limit</code><span>紅字初現於螢幕之角，此乃預警，非懲罰。</span></li>
-      <li><b>第七籤 · 中平籤</b><code>You are out of free messages until 9 PM</code><span>免費之身，本就寄人籬下；九點復更，尚在今日之內。</span></li>
-      <li><b>第十二籤 · 中平籤</b><code>Your limit will reset at 3pm (America/Santiago)</code><span>智利之午後，非爾之午後。時區一錯，人生全錯。</span></li>
-      <li><b>第十九籤 · 下下籤</b><code>Opus weekly limit reached ∙ resets Oct 6, 1pm</code><span>五小時者小關，一週者大關，宜安分守己改用 Sonnet。</span></li>
-      <li><b>第二十三籤 · 下籤</b><code>You've hit your usage limit.</code><span>短短六字，不留餘地，不附理由。大道至簡，被擋亦然。</span></li>
-      <li><b>第三十籤 · 下籤</b><code>API Error: Rate limit reached · 429</code><span>訂閱與 API 同用一句話，教人分不清死因。</span></li>
-      <li><b>第三十六籤 · 中吉籤</b><code>Tip: Long chats cause you to reach your usage limits faster.</code><span>它早已提醒過你，是你不聽。此籤非罰，乃是回音。</span></li>
-      <li><b>第四十籤 · 下籤</b><code>/upgrade to increase your usage limit</code><span>此非籤詩，此乃業配。神明伸手，其意甚明。</span></li>
-      <li><b>第四十九籤 · 上上籤</b><code>（無訊息，額度尚存）</code><span>螢幕清淨，紅字未生，此乃上上籤，然福不長久。</span></li>
-    </ol>
-  </section>
-
-  <section class="faq">
-    <h2>三個常被問的問題</h2>
-    <dl>
-      <dt>用量上限多久重置一次？</dt>
-      <dd>訂閱方案是五小時的滾動視窗，從你當天第一則訊息開始算。上面還疊了一層每週上限，所以偶爾會看到重置時間落在好幾天後 —— 那不是壞掉，是週上限。</dd>
-      <dt>為什麼在網頁上聊天，Claude Code 也沒額度了？</dt>
-      <dd>claude.ai、Claude Code、Claude Desktop 共用同一份帳號額度。你在哪一邊用，都是從同一個桶子裡舀。</dd>
-      <dt>被擋住的當下能做什麼？</dt>
-      <dd>切換到較輕量的模型、開一個新對話把上下文砍短，或就是等。開發者可以改走 API 的用量付費。抽籤沒有用，但比乾等有趣。</dd>
-    </dl>
-  </section>
+<section class="faq">
+  <h2>香客常問</h2>
+  <dl>
+    <div><dt>Claude 的用量上限多久重置一次？</dt><dd>五小時上限從你送出第一則訊息開始算，五小時後全額恢復。上面還有一層每週上限，在每週固定的時間重置，所以有時會看到重置時間落在好幾天後。</dd></div>
+    <div><dt>為什麼在網頁聊天，Claude Code 也沒額度了？</dt><dd>claude.ai、Claude Code、Claude Desktop 共用同一份帳號額度，在哪裡用都算在一起。</dd></div>
+    <div><dt>被擋住的時候，換模型有用嗎？</dt><dd>看訊息寫哪一種。session limit 和 weekly limit 是所有模型共用，換了也沒用。訊息點名 Opus 或 Sonnet 時，才能用 /model 換到別的系列繼續。</dd></div>
+    <div><dt>除了等，還能做什麼？</dt><dd>可以開 usage credits，或改用 API 按量計費。平常換題目就開新對話，額度會燒得慢一點。抽籤沒有用，但比乾等有趣。</dd></div>
+  </dl>
+</section>
 </main>
 
 <footer>
-  <p class="offering">本宮由 <a href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a> 供奉，收錄於<a href="https://sectools.tw/tools" rel="noopener">神奇無用工具集</a>。</p>
-  <p class="fineprint">
-    不具法律效力，也不會替你增加額度。<br>
-    籤詩內容取自真實世界的錯誤訊息，如有雷同，那就是你今天的日常。
-  </p>
-  <p class="foot-links">
-    <a href="en/" hreflang="en">English</a> ·
-    <a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">原始碼</a> ·
-    <a href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a>
-  </p>
-  <div class="st-support"><a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></div>
+  <p>本宮由 <a href="https://sectools.tw/tools" rel="noopener">SecTools.tw</a> 供奉，收錄於<a href="https://sectools.tw/tools" rel="noopener">神奇無用工具集</a>。</p>
+  <p class="small">本宮與 Anthropic 無關，不具法律效力，也不會替你增加額度。<br>方案規則會變，請以官方文件為準。解籤內容核對於 2026 年 12 月。</p>
+  <p class="links"><a href="en/" hreflang="en">English</a><a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">原始碼</a><a class="st-coffee" href="https://sectools.tw/support" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span>小額贊助</span></a></p>
 </footer>
 
-<script>
-const REPO_SLUG = 'stwater20/five-hour-temple';
+<dialog id="slipBox" aria-label="籤詩櫃">
+  <div id="slipHere"></div>
+  <div class="acts">
+    <button class="btn" id="againBtn" type="button">再求一支</button>
+    <button class="btn ghost" id="saveBtn" type="button">存成圖片</button>
+    <button class="btn ghost" id="linkBtn" type="button">複製連結</button>
+    <button class="btn ghost" id="closeBtn" type="button">關閉</button>
+  </div>
+</dialog>
 
-const FORTUNES = [
-  { num:"第一籤", luck:"中吉籤", tier:"good",
-    text:"Approaching usage limit · /model to use best available model",
-    verdict:"紅字初現於螢幕之角，此乃預警，非懲罰。<br>速速 commit，莫待無花空折枝。",
-    wish:"趁現在，可成", wait:"五小時後來", lost:"尚未遺失，快存檔" },
-  { num:"第七籤", luck:"中平籤", tier:"mid",
-    text:"You are out of free messages until 9 PM",
-    verdict:"免費之身，本就寄人籬下。<br>九點復更，尚在今日之內，可謂仁慈。",
-    wish:"晚間可成", wait:"九時來", lost:"在冰箱，先去吃飯" },
-  { num:"第十二籤", luck:"中平籤", tier:"mid",
-    text:"Claude usage limit reached. Your limit will reset at 3pm (America/Santiago)",
-    verdict:"智利之午後，非爾之午後。<br>時區一錯，人生全錯，此籤主迷惘。",
-    wish:"時候未到", wait:"會來，但你算錯了", lost:"你的時區" },
-  { num:"第十九籤", luck:"下下籤", tier:"bad",
-    text:"Opus weekly limit reached ∙ resets Oct 6, 1pm",
-    verdict:"五小時者小關，一週者大關。<br>此籤主七日之刑，宜安分守己，改用 Sonnet。",
-    wish:"七日後再議", wait:"十月六日", lost:"這一整週" },
-  { num:"第二十三籤", luck:"下籤", tier:"bad",
-    text:"You've hit your usage limit.",
-    verdict:"短短六字，不留餘地，不附理由。<br>大道至簡，被擋亦然。",
-    wish:"不成", wait:"不來", lost:"尋不著" },
-  { num:"第三十籤", luck:"下籤", tier:"bad",
-    text:"API Error: Rate limit reached  ·  429 rate_limit_error",
-    verdict:"訂閱與 API 同用一句話，教人分不清死因。<br>此籤主錯亂，宜先查明自己走的是哪條路。",
-    wish:"查明後可成", wait:"來錯了門", lost:"死因" },
-  { num:"第三十六籤", luck:"中吉籤", tier:"good",
-    text:"Tip: Long chats cause you to reach your usage limits faster.",
-    verdict:"它早已提醒過你，是你不聽。<br>此籤非罰，乃是回音。",
-    wish:"換個對話則成", wait:"早已在門口", lost:"上下文，開新的吧" },
-  { num:"第四十籤", luck:"下籤", tier:"bad",
-    text:"/upgrade to increase your usage limit",
-    verdict:"此非籤詩，此乃業配。<br>神明伸手，其意甚明。",
-    wish:"花錢可成", wait:"業務來", lost:"你的錢包" },
-  { num:"第四十九籤", luck:"上上籤", tier:"good",
-    text:"// 無訊息 · 額度尚存",
-    verdict:"螢幕清淨，紅字未生，此乃上上籤。<br>然福不長久，宜即刻用之。",
-    wish:"即刻可成", wait:"立刻來", lost:"無" }
-];
-
-const LABELS = { again:"再 求 一 支", reset:"距 離 重 置 &nbsp;" };
-</script>
 <script src="app.js"></script>
 </body>
 </html>

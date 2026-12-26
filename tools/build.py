@@ -252,7 +252,7 @@ def FOOT(k,path):
     return f'''<footer>
   <p>{t['offer']}</p>
   <p class="small">{t['fine']}</p>
-  <p class="links"><a href="{other(k,path)}" hreflang="{t['otherlang']}">{t['otherfull']}</a><a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">{t['srcl']}</a><a class="st-coffee" href="{t['donu']}" target="_blank" rel="noopener noreferrer">{CUP}<span>{t['don']}</span></a></p>
+  <p class="links"><a href="{other(k,path)}" hreflang="{t['otherlang']}">{t['otherfull']}</a><a href="https://github.com/stwater20/five-hour-temple" target="_blank" rel="noopener">{t['srcl']}</a><a href="/crash-museum/{'' if k=='zh' else 'en/'}">{'分館：國立當機博物館' if k=='zh' else 'Annex: National Museum of Crashes'}</a><a class="st-coffee" href="{t['donu']}" target="_blank" rel="noopener noreferrer">{CUP}<span>{t['don']}</span></a></p>
 </footer>
 '''
 

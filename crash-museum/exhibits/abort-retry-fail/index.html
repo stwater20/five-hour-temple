@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abort, Retry, Fail? 是什麼意思？由來與解法｜國立當機博物館</title>
+<meta name="description" content="A 槽沒有磁片，或門沒關好。A 放棄整個程式，R 再試一次，F 告訴程式這次讀取失敗，讓它自己處理。">
+<link rel="canonical" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/abort-retry-fail/"><link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/abort-retry-fail/"><link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/crash-museum/en/exhibits/abort-retry-fail/"><link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/abort-retry-fail/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="國立當機博物館"><meta property="og:title" content="Abort, Retry, Fail? 是什麼意思？由來與解法｜國立當機博物館"><meta property="og:description" content="A 槽沒有磁片，或門沒關好。A 放棄整個程式，R 再試一次，F 告訴程式這次讀取失敗，讓它自己處理。"><meta property="og:url" content="https://five-hour-temple.sectools.tw/crash-museum/exhibits/abort-retry-fail/"><meta property="og:image" content="https://five-hour-temple.sectools.tw/crash-museum/og/abort-retry-fail.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_TW"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#008080">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230000AA'/%3E%3Ctext x='5' y='24' font-family='Arial' font-size='22' fill='%23fff'%3E:(%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:wght@700;900&family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;900&family=VT323&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Abort, Retry, Fail? 是什麼意思？由來與解法", "description": "A 槽沒有磁片，或門沒關好。A 放棄整個程式，R 再試一次，F 告訴程式這次讀取失敗，讓它自己處理。", "inLanguage": "zh-Hant", "image": "https://five-hour-temple.sectools.tw/crash-museum/og/abort-retry-fail.jpg", "mainEntityOfPage": "https://five-hour-temple.sectools.tw/crash-museum/exhibits/abort-retry-fail/", "author": {"@type": "Organization", "name": "SecTools.tw", "url": "https://sectools.tw/"}, "publisher": {"@type": "Organization", "name": "SecTools.tw", "url": "https://sectools.tw/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "國立當機博物館", "item": "https://five-hour-temple.sectools.tw/crash-museum/"}, {"@type": "ListItem", "position": 2, "name": "Abort, Retry, Fail?", "item": "https://five-hour-temple.sectools.tw/crash-museum/exhibits/abort-retry-fail/"}]}]}</script>
+</head>
+<body class="solo boot">
+<header class="top"><a href="../../">國立當機博物館</a><a href="../../#boot">第二展廳　開不了機</a></header>
+<main class="hall boot">
+<article class="ex" id="abort-retry-fail">
+<div class="stage"><button class="touch" type="button" data-fx="dos" data-slug="abort-retry-fail" data-n="5" data-name="Abort, Retry, Fail?" aria-label="觸摸展品：Abort, Retry, Fail?"><svg viewBox="0 0 360 300" aria-hidden="true"><path d="M120 262h120l18 38H102z" fill="#C6BC9F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><rect x="92" y="290" width="176" height="10" rx="3" fill="#9C9277" /><path d="M40 22h280a14 14 0 0 1 14 14v208a18 18 0 0 1-18 18H44a18 18 0 0 1-18-18V36a14 14 0 0 1 14-14z" fill="#E3DBC3" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><path d="M26 226v18a18 18 0 0 0 18 18h272a18 18 0 0 0 18-18v-18z" fill="#C6BC9F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><rect x="46" y="40" width="268" height="184" rx="16" fill="#9C9277" /><rect x="54" y="48" width="252" height="168" rx="12" fill="#050505" /><svg x="54" y="48" width="252" height="168" viewBox="0 0 252 168"><text x="14" y="34" font-size="17" fill="#C8C8C8" class="fp" text-anchor="start" >A:\&gt;dir</text><text x="14" y="66" font-size="17" fill="#C8C8C8" class="fp" text-anchor="start" >Not ready reading drive A</text><text x="14" y="86" font-size="17" fill="#C8C8C8" class="fp" text-anchor="start" >Abort, Retry, Fail?r</text><text x="14" y="116" font-size="17" fill="#C8C8C8" class="fp" text-anchor="start" >Not ready reading drive A</text><text x="14" y="136" font-size="17" fill="#C8C8C8" class="fp" text-anchor="start" >Abort, Retry, Fail?</text><rect x="150" y="126" width="9" height="12" rx="0" fill="#C8C8C8" class="blink"/></svg><path d="M66 58c60-8 170-8 226 0l-60 44C170 92 100 98 66 116z" fill="#fff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".07"/><circle cx="296" cy="243" r="5" fill="#4BD66B" /><rect x="54" y="238" width="46" height="9" rx="2" fill="#9C9277" /><g transform="rotate(-9 300 250)"><rect x="262" y="214" width="78" height="80" rx="3" fill="#22252B" /><rect x="276" y="214" width="50" height="26" rx="1" fill="#B8BCC2" /><rect x="308" y="217" width="9" height="19" rx="0" fill="#22252B" /><rect x="272" y="250" width="58" height="40" rx="2" fill="#F5F1E2" /><text x="301" y="268" font-size="11" fill="#29324E" class="fh" text-anchor="middle" >BACKUP</text><text x="301" y="283" font-size="11" fill="#29324E" class="fh" text-anchor="middle" >(maybe)</text></g></svg></button><div class="plinth"><span>請勿觸摸</span></div></div>
+<div class="label"><div class="plate"><p class="no">No. 05</p><p class="line">三個選項，沒有一個是「好」。</p><dl><div><dt>年代</dt><dd>1980 年代</dd></div><div><dt>出土地</dt><dd>MS-DOS</dd></div><div><dt>材質</dt><dd>磁碟片、三個選項</dd></div></dl></div></div>
+</article>
+<div class="text"><h1>Abort, Retry, Fail?</h1><pre>Not ready reading drive A
+Abort, Retry, Fail?</pre>
+<h2>這句話在說什麼</h2><p>A 槽沒有磁片，或門沒關好。A 放棄整個程式，R 再試一次，F 告訴程式這次讀取失敗，讓它自己處理。</p>
+<h2>來歷</h2><p>Fail 是 MS-DOS 3.3 才加進來的。在那之前只有放棄、重試和忽略，而忽略會假裝讀取成功，把垃圾資料交給程式。大多數人的做法是一直按 R，直到找到磁片或接受現實。</p>
+<h2>現在遇到怎麼辦</h2><p>放入磁片，按 R。沒有磁碟機的話，恭喜你活在現在。</p>
+<h2>資料來源</h2><ul><li><a href="https://en.wikipedia.org/wiki/Abort,_Retry,_Fail%3F">Wikipedia: Abort, Retry, Fail?</a></li><li><a href="https://www.theregister.com/2022/02/14/dave_plummer_abort_retry_fail/">The Register</a></li></ul></div>
+</main>
+<nav class="pn"><a href="../keyboard-not-found-press-f1/"><small>上一件</small>Keyboard not found, press F1</a><a href="../sad-mac/"><small>下一件</small>悲傷麥金塔</a></nav>
+<footer><p>本館並非國立，也不是博物館。</p><p class="s">各產品名稱與商標屬於原公司，本館與它們無關。畫面皆為重新繪製。</p><p class="ln"><a href="https://sectools.tw/tools">更多神奇無用工具</a><a href="/">本館：五小時宮</a><a href="https://github.com/stwater20/five-hour-temple">原始碼</a><a href="https://sectools.tw/support">建議票價：小額贊助</a></p></footer>
+<nav class="bar" aria-label="導覽">
+<div class="menu" id="menu" hidden><b>國立當機博物館</b><div><a href="../../#machine"><small>第一展廳</small>機械與紙</a><a href="../../#boot"><small>第二展廳</small>開不了機</a><a href="../../#terminal"><small>第三展廳</small>終端機裡</a><a href="../../#lost"><small>第四展廳</small>送不到的東西</a><a href="../../#forgery"><small>鑑定室</small>真品與贗品</a><a href="../../#report">毀損事故報告書</a><a href="https://github.com/stwater20/five-hour-temple/issues/new">捐贈一句錯誤訊息</a></div></div>
+<button class="start" id="start" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true">:(</i>導覽</button>
+<span class="tray"><span class="up"><span class="w">已連續運作 </span><b id="uptime">00:00:00</b></span><a href="../../#report">事故 <b id="count">0</b></a><a href="../../en/exhibits/abort-retry-fail/" hreflang="en">EN</a></span>
+</nav>
+<dialog id="crash" aria-label="當機畫面"><div id="fx"></div><button id="leave" type="button">離開（Esc）</button></dialog>
+<div id="slip" role="status" hidden></div>
+<script src="../../app.js" data-root="../../"></script>
+</body>
+</html>

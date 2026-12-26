@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NullPointerException 是什麼意思？由來與解法｜國立當機博物館</title>
+<meta name="description" content="程式以為那裡有東西，伸手一拿，什麼都沒有。">
+<link rel="canonical" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/nullpointerexception/"><link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/nullpointerexception/"><link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/crash-museum/en/exhibits/nullpointerexception/"><link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/nullpointerexception/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="國立當機博物館"><meta property="og:title" content="NullPointerException 是什麼意思？由來與解法｜國立當機博物館"><meta property="og:description" content="程式以為那裡有東西，伸手一拿，什麼都沒有。"><meta property="og:url" content="https://five-hour-temple.sectools.tw/crash-museum/exhibits/nullpointerexception/"><meta property="og:image" content="https://five-hour-temple.sectools.tw/crash-museum/og/nullpointerexception.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_TW"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#008080">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230000AA'/%3E%3Ctext x='5' y='24' font-family='Arial' font-size='22' fill='%23fff'%3E:(%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:wght@700;900&family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;900&family=VT323&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "NullPointerException 是什麼意思？由來與解法", "description": "程式以為那裡有東西，伸手一拿，什麼都沒有。", "inLanguage": "zh-Hant", "image": "https://five-hour-temple.sectools.tw/crash-museum/og/nullpointerexception.jpg", "mainEntityOfPage": "https://five-hour-temple.sectools.tw/crash-museum/exhibits/nullpointerexception/", "author": {"@type": "Organization", "name": "SecTools.tw", "url": "https://sectools.tw/"}, "publisher": {"@type": "Organization", "name": "SecTools.tw", "url": "https://sectools.tw/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "國立當機博物館", "item": "https://five-hour-temple.sectools.tw/crash-museum/"}, {"@type": "ListItem", "position": 2, "name": "NullPointerException", "item": "https://five-hour-temple.sectools.tw/crash-museum/exhibits/nullpointerexception/"}]}]}</script>
+</head>
+<body class="solo terminal">
+<header class="top"><a href="../../">國立當機博物館</a><a href="../../#terminal">第三展廳　終端機裡</a></header>
+<main class="hall terminal">
+<article class="ex" id="nullpointerexception">
+<div class="stage"><button class="touch" type="button" data-fx="npe" data-slug="nullpointerexception" data-n="12" data-name="NullPointerException" aria-label="觸摸展品：NullPointerException"><svg viewBox="0 0 360 300" aria-hidden="true"><rect x="34" y="10" width="292" height="236" rx="4" fill="#B98A2C" /><rect x="42" y="18" width="276" height="220" rx="3" fill="#E5BE5C" /><rect x="56" y="32" width="248" height="192" rx="2" fill="#8C6416" /><rect x="62" y="38" width="236" height="180" rx="0" fill="#3A2A3C" /><circle cx="44" cy="20" r="13" fill="#E5BE5C" /><circle cx="44" cy="20" r="6" fill="#8C6416" /><circle cx="44" cy="236" r="13" fill="#E5BE5C" /><circle cx="44" cy="236" r="6" fill="#8C6416" /><circle cx="316" cy="20" r="13" fill="#E5BE5C" /><circle cx="316" cy="20" r="6" fill="#8C6416" /><circle cx="316" cy="236" r="13" fill="#E5BE5C" /><circle cx="316" cy="236" r="6" fill="#8C6416" /><circle cx="180" cy="17" r="7" fill="#B98A2C" /><circle cx="180" cy="239" r="7" fill="#B98A2C" /><path d="M96 78h52v32H96z" fill="none" stroke="#D9C7DB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="122" y="99" font-size="15" fill="#D9C7DB" class="fm" text-anchor="middle" >user</text><path d="M150 94c50 0 60 60 96 62" fill="none" stroke="#D9C7DB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/><path d="M236 146l12 10-13 8" fill="none" stroke="#D9C7DB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="262" y="190" font-size="18" fill="#8B6F8E" class="fm" text-anchor="middle" >null</text><path d="M140 300l24-54M220 300l-24-54" fill="none" stroke="#6B4A12" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><rect x="130" y="256" width="100" height="22" rx="2" fill="#E5BE5C" /><text x="180" y="271" font-size="12" fill="#3A2A3C" class="fs" text-anchor="middle" >Untitled, 1965</text></svg></button><div class="plinth"><span>請勿觸摸</span></div></div>
+<div class="label"><div class="plate"><p class="no">No. 12</p><p class="line">作者本人估價：十億美元。</p><dl><div><dt>年代</dt><dd>1965 年埋下</dd></div><div><dt>出土地</dt><dd>ALGOL W，後來到處都是</dd></div><div><dt>材質</dt><dd>鍍金畫框，內容物為 null</dd></div></dl></div></div>
+</article>
+<div class="text"><h1>NullPointerException</h1><pre>Exception in thread &quot;main&quot; java.lang.NullPointerException</pre>
+<h2>這句話在說什麼</h2><p>程式以為那裡有東西，伸手一拿，什麼都沒有。</p>
+<h2>來歷</h2><p>Tony Hoare 在 1965 年設計 ALGOL W 時加入了 null 參照，理由是「實作起來太容易了」。2009 年他在演講裡稱之為「我的十億美元錯誤」。</p>
+<h2>現在遇到怎麼辦</h2><p>看堆疊追蹤裡第一行屬於你自己的程式碼，找出哪個變數是 null，再往回查它為什麼沒有值。</p>
+<h2>資料來源</h2><ul><li><a href="https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/">InfoQ: The Billion Dollar Mistake</a></li></ul></div>
+</main>
+<nav class="pn"><a href="../segmentation-fault-core-dumped/"><small>上一件</small>Segmentation fault (core dumped)</a><a href="../paamayim-nekudotayim/"><small>下一件</small>T_PAAMAYIM_NEKUDOTAYIM</a></nav>
+<footer><p>本館並非國立，也不是博物館。</p><p class="s">各產品名稱與商標屬於原公司，本館與它們無關。畫面皆為重新繪製。</p><p class="ln"><a href="https://sectools.tw/tools">更多神奇無用工具</a><a href="/">本館：五小時宮</a><a href="https://github.com/stwater20/five-hour-temple">原始碼</a><a href="https://sectools.tw/support">建議票價：小額贊助</a></p></footer>
+<nav class="bar" aria-label="導覽">
+<div class="menu" id="menu" hidden><b>國立當機博物館</b><div><a href="../../#machine"><small>第一展廳</small>機械與紙</a><a href="../../#boot"><small>第二展廳</small>開不了機</a><a href="../../#terminal"><small>第三展廳</small>終端機裡</a><a href="../../#lost"><small>第四展廳</small>送不到的東西</a><a href="../../#forgery"><small>鑑定室</small>真品與贗品</a><a href="../../#report">毀損事故報告書</a><a href="https://github.com/stwater20/five-hour-temple/issues/new">捐贈一句錯誤訊息</a></div></div>
+<button class="start" id="start" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true">:(</i>導覽</button>
+<span class="tray"><span class="up"><span class="w">已連續運作 </span><b id="uptime">00:00:00</b></span><a href="../../#report">事故 <b id="count">0</b></a><a href="../../en/exhibits/nullpointerexception/" hreflang="en">EN</a></span>
+</nav>
+<dialog id="crash" aria-label="當機畫面"><div id="fx"></div><button id="leave" type="button">離開（Esc）</button></dialog>
+<div id="slip" role="status" hidden></div>
+<script src="../../app.js" data-root="../../"></script>
+</body>
+</html>

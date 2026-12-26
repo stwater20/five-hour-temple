@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://five-hour-temple.sectools.tw/sitemap.xml
+Sitemap: https://five-hour-temple.sectools.tw/crash-museum/sitemap.xml

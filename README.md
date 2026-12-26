@@ -15,6 +15,11 @@ A Taiwanese temple oracle for the usage-limit and error messages Claude shows.
 
 訊息出自 Claude Code 官方錯誤文件、Claude 支援中心與公開的 GitHub issue。第七籤與第二十二籤來自早期 claude.ai，查無公開出處，籤上有註明。
 
+## 分館：國立當機博物館
+
+收藏 22 句經典錯誤訊息，摸了展品整個網站就會照它的方式當掉：[five-hour-temple.sectools.tw/crash-museum/](https://five-hour-temple.sectools.tw/crash-museum/)。
+原始碼在 [`crash-museum/`](crash-museum/README.md)，有自己的產生程式，和廟裡的檔案互不影響。
+
 ## 檔案
 
 | 檔案 | 用途 |

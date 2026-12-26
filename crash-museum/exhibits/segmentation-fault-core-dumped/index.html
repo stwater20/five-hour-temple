@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Segmentation fault (core dumped) 是什麼意思？由來與解法｜國立當機博物館</title>
+<meta name="description" content="程式碰了不屬於它的記憶體，被作業系統當場終止。core dumped 表示它死前的記憶體內容已經存成檔案，可以拿來驗屍。">
+<link rel="canonical" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/segmentation-fault-core-dumped/"><link rel="alternate" hreflang="zh-Hant" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/segmentation-fault-core-dumped/"><link rel="alternate" hreflang="en" href="https://five-hour-temple.sectools.tw/crash-museum/en/exhibits/segmentation-fault-core-dumped/"><link rel="alternate" hreflang="x-default" href="https://five-hour-temple.sectools.tw/crash-museum/exhibits/segmentation-fault-core-dumped/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="國立當機博物館"><meta property="og:title" content="Segmentation fault (core dumped) 是什麼意思？由來與解法｜國立當機博物館"><meta property="og:description" content="程式碰了不屬於它的記憶體，被作業系統當場終止。core dumped 表示它死前的記憶體內容已經存成檔案，可以拿來驗屍。"><meta property="og:url" content="https://five-hour-temple.sectools.tw/crash-museum/exhibits/segmentation-fault-core-dumped/"><meta property="og:image" content="https://five-hour-temple.sectools.tw/crash-museum/og/segmentation-fault-core-dumped.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_TW"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#008080">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230000AA'/%3E%3Ctext x='5' y='24' font-family='Arial' font-size='22' fill='%23fff'%3E:(%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:wght@700;900&family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;900&family=VT323&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Segmentation fault (core dumped) 是什麼意思？由來與解法", "description": "程式碰了不屬於它的記憶體，被作業系統當場終止。core dumped 表示它死前的記憶體內容已經存成檔案，可以拿來驗屍。", "inLanguage": "zh-Hant", "image": "https://five-hour-temple.sectools.tw/crash-museum/og/segmentation-fault-core-dumped.jpg", "mainEntityOfPage": "https://five-hour-temple.sectools.tw/crash-museum/exhibits/segmentation-fault-core-dumped/", "author": {"@type": "Organization", "name": "SecTools.tw", "url": "https://sectools.tw/"}, "publisher": {"@type": "Organization", "name": "SecTools.tw", "url": "https://sectools.tw/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "國立當機博物館", "item": "https://five-hour-temple.sectools.tw/crash-museum/"}, {"@type": "ListItem", "position": 2, "name": "Segmentation fault (core dumped)", "item": "https://five-hour-temple.sectools.tw/crash-museum/exhibits/segmentation-fault-core-dumped/"}]}]}</script>
+</head>
+<body class="solo terminal">
+<header class="top"><a href="../../">國立當機博物館</a><a href="../../#terminal">第三展廳　終端機裡</a></header>
+<main class="hall terminal">
+<article class="ex" id="segmentation-fault-core-dumped">
+<div class="stage"><button class="touch" type="button" data-fx="dump" data-slug="segmentation-fault-core-dumped" data-n="11" data-name="Segmentation fault (core dumped)" aria-label="觸摸展品：Segmentation fault (core dumped)"><svg viewBox="0 0 360 300" aria-hidden="true"><path d="M70 300V66C70 26 118 8 180 8s110 18 110 58v234z" fill="#8C8F88" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><path d="M82 300V70c0-34 44-50 98-50s98 16 98 50v230z" fill="#A6A99F" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><text x="180" y="84" font-size="20" fill="#4D5049" class="fm" text-anchor="middle" font-weight="700">SEGMENTATION</text><text x="180" y="112" font-size="26" fill="#4D5049" class="fm" text-anchor="middle" font-weight="700">FAULT</text><text x="180" y="150" font-size="18" fill="#4D5049" class="fm" text-anchor="middle" font-weight="700">(core dumped)</text><text x="180" y="184" font-size="11" fill="#6E7169" class="fm" text-anchor="middle" >7f 45 4c 46 02 01 01 00</text><text x="180" y="200" font-size="11" fill="#6E7169" class="fm" text-anchor="middle" >00 00 00 00 00 00 00 00</text><text x="180" y="216" font-size="11" fill="#6E7169" class="fm" text-anchor="middle" >de ad be ef ca fe ba be</text><text x="180" y="232" font-size="11" fill="#6E7169" class="fm" text-anchor="middle" >03 00 3e 00 01 00 00 00</text><path d="M250 26l-26 44 20 34-38 52 24 36-20 44 16 64" fill="none" stroke="#4D5049" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M224 70l-30 6M206 156l-34-8" fill="none" stroke="#4D5049" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M282 300l-8-22 26 8 10 14zM60 300l8-12 14 12z" fill="#8C8F88" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /></svg></button><div class="plinth"><span>請勿觸摸</span></div></div>
+<div class="label"><div class="plate"><p class="no">No. 11</p><p class="line">C 語言給新手的見面禮。</p><dl><div><dt>年代</dt><dd>1970 年代</dd></div><div><dt>出土地</dt><dd>Unix</dd></div><div><dt>材質</dt><dd>石碑，已龜裂</dd></div></dl></div></div>
+</article>
+<div class="text"><h1>Segmentation fault (core dumped)</h1>
+<h2>這句話在說什麼</h2><p>程式碰了不屬於它的記憶體，被作業系統當場終止。core dumped 表示它死前的記憶體內容已經存成檔案，可以拿來驗屍。</p>
+<h2>來歷</h2><p>core 指的是磁芯記憶體，1950 到 1970 年代的主流。那種記憶體早就進了真正的博物館，名字卻還留在每一台 Linux 上。</p>
+<h2>現在遇到怎麼辦</h2><p>用除錯器打開 core 檔看停在哪一行，或加上 <code>-fsanitize=address</code> 重新編譯。</p>
+<h2>資料來源</h2><ul><li><a href="https://en.wikipedia.org/wiki/Core_dump">Wikipedia: Core dump</a></li><li><a href="https://blog.cloudflare.com/why-is-there-a-v-in-sigsegv-segmentation-fault">Cloudflare: Why is there a “V” in SIGSEGV</a></li></ul></div>
+</main>
+<nav class="pn"><a href="../crowdstrike-blue-screen/"><small>上一件</small>CrowdStrike 大當機</a><a href="../nullpointerexception/"><small>下一件</small>NullPointerException</a></nav>
+<footer><p>本館並非國立，也不是博物館。</p><p class="s">各產品名稱與商標屬於原公司，本館與它們無關。畫面皆為重新繪製。</p><p class="ln"><a href="https://sectools.tw/tools">更多神奇無用工具</a><a href="/">本館：五小時宮</a><a href="https://github.com/stwater20/five-hour-temple">原始碼</a><a href="https://sectools.tw/support">建議票價：小額贊助</a></p></footer>
+<nav class="bar" aria-label="導覽">
+<div class="menu" id="menu" hidden><b>國立當機博物館</b><div><a href="../../#machine"><small>第一展廳</small>機械與紙</a><a href="../../#boot"><small>第二展廳</small>開不了機</a><a href="../../#terminal"><small>第三展廳</small>終端機裡</a><a href="../../#lost"><small>第四展廳</small>送不到的東西</a><a href="../../#forgery"><small>鑑定室</small>真品與贗品</a><a href="../../#report">毀損事故報告書</a><a href="https://github.com/stwater20/five-hour-temple/issues/new">捐贈一句錯誤訊息</a></div></div>
+<button class="start" id="start" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true">:(</i>導覽</button>
+<span class="tray"><span class="up"><span class="w">已連續運作 </span><b id="uptime">00:00:00</b></span><a href="../../#report">事故 <b id="count">0</b></a><a href="../../en/exhibits/segmentation-fault-core-dumped/" hreflang="en">EN</a></span>
+</nav>
+<dialog id="crash" aria-label="當機畫面"><div id="fx"></div><button id="leave" type="button">離開（Esc）</button></dialog>
+<div id="slip" role="status" hidden></div>
+<script src="../../app.js" data-root="../../"></script>
+</body>
+</html>
